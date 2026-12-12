@@ -1,28 +1,30 @@
 # ComfyUI_MinimaxH3_Style_Selector
 
-Seletor visual de prompts de estilo para o MiniMax H3 Image. O catálogo reúne 600 estilos, com os 397 nomes e IDs do Krea2 Style Selector e 203 presets adicionais de fotografia, animação, artes tradicionais e design gráfico.
+[Português brasileiro](README_PTBR.md)
 
-## Como usar
+A visual style prompt selector for MiniMax H3 Image. The catalog includes 600 styles, preserving all 397 names and IDs from Krea2 Style Selector and adding 203 presets covering photography, animation, traditional arts, and graphic design.
 
-1. Coloque esta pasta em `ComfyUI/custom_nodes` e reinicie o ComfyUI.
-2. Adicione **ComfyUI_MinimaxH3_Style_Selector** em **MiniMax → Style**.
-3. Use o menu de estilos, os botões de navegação ou a galeria. Na galeria, você pode pesquisar, ordenar, marcar favoritos e copiar o prompt.
-4. Concatene a descrição do assunto com a saída `style_prompt` e conecte o resultado à entrada `prompt` do **MiniMax H3 Image Conditioning**. A saída `style_name` fornece o nome do preset.
+## Usage
 
-Os prompts são escritos em inglês e descrevem o estilo. Para comparar as prévias, todas usam a mesma descrição de uma jovem adulta em seu quarto. As imagens da galeria são geradas com o ImageGen e armazenadas localmente em WebP com 1254 × 1254 pixels. Nos casos em que o gerador recusou uma referência direta, a prévia demonstra as técnicas visuais do estilo em uma imagem original.
+1. Place this folder in `ComfyUI/custom_nodes` and restart ComfyUI.
+2. Add **ComfyUI_MinimaxH3_Style_Selector** under **MiniMax → Style**.
+3. Use the style dropdown, navigation buttons, or gallery. In the gallery, you can search, sort, save favorites, and copy prompts.
+4. Combine your subject description with the `style_prompt` output and connect the combined text to the `prompt` input of **MiniMax H3 Image Conditioning**. The `style_name` output provides the preset name.
 
-## Gerar prévias com o MiniMax H3 Image local
+Each prompt describes the style in English. The previews use the same description of a young adult woman in her bedroom so you can compare styles. The gallery images were generated with ImageGen and are stored locally as 1254 × 1254 WebP files. Where the generator declined a direct reference, the preview demonstrates the style's visual techniques in an original image.
 
-Com o workflow `ComfyUI_MinimaxH3_Style_Selector` salvo no ComfyUI da porta 8188, execute o script com o Python da instalação.
+## Generate previews locally with MiniMax H3 Image
+
+With the `ComfyUI_MinimaxH3_Style_Selector` workflow saved in the ComfyUI instance on port 8188, run the script with your ComfyUI installation's Python interpreter.
 
 ```sh
 python scripts/generate_previews.py
 ```
 
-Use `--style ghibli-style` para gerar um único estilo ou `--workflow CAMINHO` para apontar para o workflow salvo em outro perfil. O script espera a fila ficar livre, envia uma imagem por vez e retoma a partir dos arquivos já validados. A galeria e o node funcionam com um catálogo e prévias locais.
+Use `--style ghibli-style` to generate a single preview or `--workflow PATH` to point to a workflow saved under another profile. The script waits for the queue to become idle, submits one image at a time, and skips files it has already validated. The gallery and selector use a local catalog and local previews.
 
-## Créditos
+## Credits
 
-- Os controles do node e a galeria foram adaptados do [Krea2 Style Selector](https://github.com/futurediffusion/Krea2-styles-Comfy-ui-Node), com arquitetura original do [XAV-Games](https://github.com/XAV-Games/comfyui-xav-anima-style-selector). Consulte a [licença MIT](LICENSE).
-- Os nomes dos estilos herdados vêm do catálogo [Clio Style Preview](https://github.com/lumenastrum/clio-style-preview), creditado pelo projeto Krea2 ao conjunto da comunidade compilado por `u/Dear-Spend-2865`.
-- Os prompts foram escritos para o MiniMax H3 Image com base em referências de cada estilo. A composição segue o [guia de prompts do MiniMax](https://github.com/MiniMax-AI/MiniMax-H3-Image/tree/main/skills/h3-image-prompt-writing). Consulte também as [referências do catálogo](docs/referencias.tsv).
+- The node controls and gallery were adapted from [Krea2 Style Selector](https://github.com/futurediffusion/Krea2-styles-Comfy-ui-Node), based on the original architecture by [XAV-Games](https://github.com/XAV-Games/comfyui-xav-anima-style-selector). See the [MIT license](LICENSE).
+- The inherited style names come from [Clio Style Preview](https://github.com/lumenastrum/clio-style-preview). The Krea2 project credits the community style set compiled by `u/Dear-Spend-2865`.
+- The prompts were written for MiniMax H3 Image using references for each style. Their structure follows the [MiniMax prompt guide](https://github.com/MiniMax-AI/MiniMax-H3-Image/tree/main/skills/h3-image-prompt-writing). See the [catalog references](docs/referencias.tsv).

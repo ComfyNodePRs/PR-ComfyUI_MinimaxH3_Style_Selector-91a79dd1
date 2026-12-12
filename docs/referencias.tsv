@@ -1,0 +1,777 @@
+style_id	reference_url	research_focus
+anime-style	https://macc.bunka.go.jp/7800/	Japanese animation production cels, concept art and drawings
+ghibli-style	https://www.ghibli.jp/works/totoro/	Official Totoro stills and restrained character modeling
+ghibli-style	https://d3buuag9gcp8bb.cloudfront.net/articles/yoji-takeshige-painting-the-worlds-of-studio-ghibli-publication-animation-050226	Background painter and art director Yoji Takeshige on color and image boards
+ghibli-style	https://www.ghibli.jp/works/majo/	Official Kiki stills, including matte cel characters over observed painted interiors
+ghibli-style	https://preview.academymuseum.org/exhibitions/hayao-miyazaki	Studio archive cels, background paintings and color images
+ghibli-style	https://www.sakugaart.com/en/hiroshi-ono-backgrounds-that-whisper-emotion/	Kiki art direction, gouache practice and color layouts
+70s-anime	https://geidai.repo.nii.ac.jp/record/2000118/files/hakukoku5_full.pdf#page=132	Tokyo University of the Arts research on Yamato production and aesthetics
+manga-style	https://mediag.bunka.go.jp/article/article-17336/	Japanese cultural agency reporting on the British Museum manga exhibition
+akira-style	https://www.riekeles.com/anime-architecture	Production background art and artist interviews about Akira
+akira-style	https://api.pageplace.de/preview/DT0400.9781844578108_A29623741/preview-9781844578108_A29623741.pdf#page=10	BFI Film Classics on cel layers, perspective and staging
+akira-toriyama-style	https://en.dragon-ball-official.com/news/01_2953.html	Toriyama's V Jump cover art dated and illustrated by the publisher
+atsushi-ohkubo-style	https://squareenixmangaandbooks.square-enix-games.com/en-us/series/soul-eater	Publisher archive of Ohkubo's original color pages and new cover art
+attack-on-titan-style	https://kodansha.us/series/attack-on-titan-guidebook-inside-and-outside/volume-1/	Creator guidebook and colored production drawings
+chainsaw-man-style	https://www.viz.com/shonenjump/chapters/chainsaw-man?locale=en	Official manga chapters and Fujimoto's original visual staging
+jujutsu-kaisen-style	https://www.shonenjump.com/j/sp_jujutsu_kaisen/	Original creator materials and art boards in Shueisha's exhibition
+my-hero-academia-style	https://www.viz.com/manga-books/manga/my-hero-academia-volume-1/product/3767	Horikoshi's first collected volume and official preview
+berserk-manga-style	https://www.panini.es/media/paniniFiles/Ndp-El-arte-de-Berserk.pdf#page=2	Exhibition catalog with original studies and Miura's creative method
+bleach-style	https://www.viz.com/manga-books/manga/bleach-volume-1/product/167/digital	Tite Kubo manga preview and ink economy
+frieren-style	https://frieren-anime.jp/news/929/	Animation production’s published environmental art boards and concept art
+boichi-style	https://mangaplus.shueisha.co.jp/web_pages/216/	Shueisha editor interview about Boichi’s illustration and design
+boichi-style	https://www.youtube.com/watch?v=gzVZZMlo5uo	Boichi demonstrating original drawing at a VIZ event
+cinematic-anime	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+classic-shojo-illustration	https://ac.nact.jp/english/exhibition_special/2026/shojomanga/	National Art Center survey and original shōjo art
+euromanga-style	https://cnlj.bnf.fr/sites/default/files/bibliographies/Taniguchi_Jiro.pdf#page=13	Bibliothèque nationale de France on Taniguchi's Japanese and European traditions
+watercolor-anime-illustration	https://tips.clip-studio.com/ja-jp/articles/1801?org=1	Watercolor adapted from cel color, paper and edges
+granblue-fantasy-pin-up-style	https://granbluefantasy.com/en/interview/person_1/	Cygames’ creator account and official fantasy illustration art
+granblue-fantasy-pin-up-style	https://magazine.cygames.co.jp/en/archives/4554	Illustration team pipeline and published art examples
+katsuya-terada-style	https://span-art.com/exhibition/2022/202210_teradakatsuya.html	Terada solo exhibition of penwork and mixed drawings
+manhwa-ultradetailed-art	https://yenpress.com/titles/9781975319441-solo-leveling-vol-1-comic	REDICE Studio color manhwa, published art and credits
+murata-hyperrealism	https://www.viz.com/shonenjump/chapters/one-punch-man	Murata’s official One-Punch Man chapters
+midjourney-niji-inspired-digital-illustration	https://nijijourney.com/blog/style-creator	Niji Journey's official visual examples and style controls
+shindol-style	https://www.anime-expo.org/wp-content/uploads/2022/09/AX-22-ProgramGuide-super-reduced.pdf#page=26	Creator identity and practice; color direction is a catalog interpretation
+solo-leveling-art	https://yenpress.com/titles/9781975319441-solo-leveling-vol-1-comic	REDICE Studio color manhwa, published art and credits
+pony-2-5d-realism	https://civitai.com/models/257749/pony-diffusion-v6-xl	Original Pony checkpoint and visual examples for a MiniMax prompt interpretation
+pony-illustrious-checkpoint-style	https://civitai.com/models/257749/pony-diffusion-v6-xl	Original Pony checkpoint and visual examples for a MiniMax prompt interpretation
+pony-illustrious-checkpoint-style	https://huggingface.co/OnomaAIResearch/Illustrious-XL-v1.1	Developer’s Illustrious model card
+yoshitaka-amano-style	https://mizuma-art.co.jp/en/exhibitions/2607_amano/	Distinct ink-on-washi, metallic-leaf and pastel work in Amano’s exhibition
+yoshitaka-amano-fine-art	https://mizuma-art.co.jp/en/exhibitions/2607_amano/	Distinct ink-on-washi, metallic-leaf and pastel work in Amano’s exhibition
+yoshitaka-amano-fine-art	https://www.artsandletters.org/exhibitions?slug=yoshitaka-amano	Amano’s gallery drawings and fine-art exhibition
+death-note-style	https://www.viz.com/manga-books/manga/death-note-volume-1/product/513	Takeshi Obata’s credited manga and preview
+jojo-s-bizarre-adventure-style	https://shop.viz.com/collections/jojos-bizarre-adventure	Araki’s publisher-collected visual periods and covers
+one-piece-style	https://www.viz.com/manga-books/manga/one-piece-volume-1/product/139/paperback	Oda’s work as exhibited by its publisher
+sailor-moon-style	https://kodansha.us/series/pretty-guardian-sailor-moon-eternal-edition/	Kodansha archive of Naoko Takeuchi cover and manga artwork
+chibi-anime	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+anime-key-visual	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+junji-ito-style	https://jhorrorpj.exhibit.jp/jiee/highlight.html	Junji Ito exhibition with original pages
+anime-illustration	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+ultradetailed-manga-illustration	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+polished-ultrarealistic-anime-pin-up	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+thin-delicate-outline-romantic-anime-photographic-hybrid	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+cel-shading	https://tips.clip-studio.com/ja-jp/articles/1801?org=1	Watercolor adapted from cel color, paper and edges
+khyleri-style	https://x.com/khyleri/status/1814329369986531658	Artist-posted illustration, checked through its public index
+80s-anime-style	https://macc.bunka.go.jp/7800/	Cel, storyboard and concept production examples, used as family references for invented hybrids
+modern-pokemon-anime-style	https://parents.pokemon.com/en-us/animation/	Official Pokémon Animation imagery and current series
+clamp-style	https://www.nact.jp/exhibition_special/2024/clamp/	CLAMP original artwork and production periods at the National Art Center
+naruto-style	https://www.viz.com/manga-books/manga/naruto-volume-1-0/product/91	Kishimoto’s published first-volume cover and manga preview
+polished-mobile-gacha-style	https://granbluefantasy.com/en/interview/person_1/	Cygames’ creator account and official fantasy illustration art
+polished-mobile-gacha-style	https://magazine.cygames.co.jp/en/archives/4554	Illustration team pipeline and published art examples
+crayon-shin-chan-style	https://www.tv-asahicontents.com/en/program/shinchan	TV Asahi’s program guide with official visual examples
+yoshiyuki-sadamoto-style	https://www.crunchyroll.com/ko/news/features/2026/2/13/evangelion-anime-30th-anniversary-exhibit-photos	Production art exhibition and Sadamoto’s character design materials
+mecha-anime-style	https://geidai.repo.nii.ac.jp/record/2000118/files/hakukoku5_full.pdf#page=132	Mecha effects and mechanical design in 1970s productions
+osamu-tezuka-style	https://tezukaosamu.net/en/manga/291.html	Osamu Tezuka official original manga art and covers
+yu-gi-oh-style	https://www.viz.com/manga-books/manga/yu-gi-oh-volume-1-0/product/154	Kazuki Takahashi official manga preview
+cartoon-style	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+invader-zim-style	https://ir.paramount.com/news-releases/news-release-details/invader-zim-returns-nickelodeon-all-new-original-tv-movie-based	Network's creator credits and series visuals
+nickelodeon-animation-style	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+nickelodeon-animation-style	https://ir.paramount.com/news-releases/news-release-details/invader-zim-returns-nickelodeon-all-new-original-tv-movie-based	Network's creator credits and series visuals
+rick-and-morty-style	https://www.adultswim.com/videos/rick-and-morty	Official Adult Swim series frames
+simpsons-style	https://time.com/5752400/adult-animation-golden-age/	Family-centered American adult animation development and examples
+south-park-style	https://southpark.cc.com/news/712d55/faq-do-you-still-use-construction-paper-to-animate-the-show	Studio explanation of paper animation look and digital production
+steven-universe-style	https://digital.darkhorse.com/books/cd942321ac4444f5b4dc990e2f9dcc62/art-of-steven-universe-the-movie	Official illustration and production art book
+adventure-time-style	https://time.com/66262/adventure-time-season-six-preview/	Illustrated creator interview and animation frames
+hanna-barbera-style	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+family-guy-style	https://time.com/5752400/adult-animation-golden-age/	Family-centered American adult animation development and examples
+modern-cartoon	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+rubber-hose-cartoon	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+disney-ultradetailed-illustration	https://www.disneyanimation.com/process/hand-drawn-animation/	Studio production workflow for drawing and finished cels
+classic-disney-feature-animation	https://www.disneyanimation.com/process/hand-drawn-animation/	Studio production workflow for drawing and finished cels
+classic-disney-feature-animation	https://www.disneyanimation.com/process/layout/	Staging and camera layout by Walt Disney Animation Studios
+cyberpunk-edgerunners-style	https://about.netflix.com/en/news/netflix-cd-projekt-red-and-studio-trigger-come-together-for-global-anime-cyberpunk-edgerunners	Netflix and Studio Trigger official series art and creator credits
+bruce-timm-noir	https://www.lemonde.fr/pixels/article/2024/08/01/derriere-la-serie-batman-caped-crusader-l-ombre-d-une-serie-culte-des-annees-1990_6263804_4408996.html	Bruce Timm production and Dark Deco discussion
+arcane-animation-still	https://www.netflix.com/tudum/features/arcane-season-two-behind-the-scenes	Fortiche production and hand-painted textures
+toon-shader	https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/toon.html	Toon lighting modes and shading bands
+tex-avery-style	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival animation artwork, cels and line drawing across periods
+gravity-falls-style	https://www.disneyplus.com/browse/entity-9995dda1-d70a-4d15-98ba-72f1d10fa406	Official distributor visual examples
+futurama-style	https://time.com/5752400/adult-animation-golden-age/	Family-centered American adult animation development and examples
+peanuts-cartoon-style	https://schulzmuseum.org/wp-content/uploads/2020/06/HiddenTreasuresSearch.pdf#page=2	Schulz Museum archived strips
+comics-style	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+alex-ross-style	https://press.warhol.org/press/heroes-villains-the-comic-book-art-of-alex-ross-and-fifteen-minutes-homage-to-andy-warhol/	The Warhol’s Alex Ross art exhibition and painting medium
+alternative-comics-style	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+amanda-conner-illustration	https://www.dc.com/talent/amanda-conner	Artist’s DC covers and comics
+american-comic-realism	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+comic-europeen-prestige	https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Cite-de-la-Bande-Dessinee/Tresors-des-collections	French cultural ministry and Cité de la Bande Dessinée archival examples
+american-pulp-illustration	https://library.syracuse.edu/special-collections-research-center/programming/special-collections-exhibitions/past-exhibitions/orange-pulp-the-pulp-magazine-and-contemporary-culture/	Pulp visual genres and original magazine covers
+frank-miller-style	https://comics.ha.com/heritage-auctions-press-releases-and-news/black-and-white-and-dead-all-over-comic-book-hero-frank-miller-offers-pages-from-his-sin-city-for-the-first-time.s?releaseId=4605	Original Sin City art and contrast
+bengal-illustration	https://www.magnetic-press.com/naja/	Publisher samples of comics drawn by artist Bengal
+crosshatched-graphic-novel	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+graphic-novel	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+franco-belgian-ultradetailed-comics	https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Cite-de-la-Bande-Dessinee/Tresors-des-collections	French cultural ministry and Cité de la Bande Dessinée archival examples
+frank-cho-style	https://conskipper.com/frank-cho-exhibit-at-new-yorks-philippe-labaune-gallery-the-conskipper-interview/	Cho interview on original art exhibited at Philippe Labaune Gallery
+enki-bilal-inspired-comic-and-digital-painting	https://fonds-enki-bilal.com/produit/philippe-druillet-x-enki-bilal-des-dieux-et-des-hommes/	Fonds Enki Bilal exhibition with original illustration
+hellboy-style	https://philippelabaune.com/show/philippe-labaune-gallery-hell-ink-water-the-art-of-mike-mignola	Mignola original drawing and painting gallery
+archie-comics-style	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+bande-dessinee-herge-goscinny-tradition	https://histoiredesarts.culture.gouv.fr/Toutes-les-ressources/Cite-de-la-Bande-Dessinee/Tresors-des-collections	French cultural ministry and Cité de la Bande Dessinée archival examples
+mark-brooks-manapul-style	https://markbrooksart.com/pages/marvel	Brooks’ original Marvel cover art
+mark-brooks-manapul-style	https://www.dc.com/blog/2011/10/06/art-tour-on-the-source-with-francis-manapul	DC studio tour with Francis Manapul
+marvel-comics-style	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+marvel-cover-art	https://markbrooksart.com/pages/marvel	Brooks’ original Marvel cover art
+milo-manara-style	https://paulgravett.com/articles/article/milo_manara	Artwork and pen-and-wash criticism
+psychological-thriller-pulp-digital-painting	https://library.syracuse.edu/special-collections-research-center/programming/special-collections-exhibitions/past-exhibitions/orange-pulp-the-pulp-magazine-and-contemporary-culture/	Pulp visual genres and original magazine covers
+dc-comics-style	https://www.loc.gov/exhibitions/comic-art/exhibition-items/	Library of Congress archival originals across comic genres, eras and artists
+zenescope-illustration	https://zenescope.com/en-gb/collections/grimm-fairy-tales-graphic-novels/grimm-fairy-tales	Original publisher examples of fantasy covers
+ryan-benjamin-style	https://ryanbenjamin.artstation.com/	Artist’s original sequential work and comic ink portfolio
+travis-charest-style	https://travischarestart.com/covers-marvel	Artist's cover portfolio, varied restrained palettes, fine graphic detailing and modeled form.
+travis-charest-style	https://travischarestart.com/interiors-marvel	Artist's linear interior work, a check against reducing the visual vocabulary to glossy paint.
+adi-granov-style	https://www.sideshow.com/blog/interview-artist-adi-granov-discusses-the-she-hulk-and-iron-man-extremis-mark-2-statues/	Artist and collaborator on sculptural shape language and dynamic silhouettes.
+adi-granov-style	https://ntuvisualartssociety.wordpress.com/2017/09/22/stgcc2017-about-adi-granov-and-his-artwork/	Artist interview and examples of mixed traditional and digital finish.
+bold-contour-style	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+clean-line-art	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+moebius-inspired-illustration	https://www.moebius.fr/pages/univers/arzach	Estate gallery of surreal science-fiction images with open space, terrain details and gentle color.
+vintage-comics	https://guides.hmcpl.org/graphicnovels/fourcolorfundamentals	Historic comic book and four-color print context. Contemporary hybrids retain outlined structure and vary optical rendering and print finish.
+jim-lee-style	https://static.dc.com/2024-01/DC-Connect_45.pdf?plid=675#page=37	DC artist spotlight and selected covers with dynamic silhouettes, expressive ink and dramatic value structure.
+joe-quesada-style	https://www.comicbookschool.com/nycc25-joe-quesada-inking-marvels-daredevil-print-remarque/	Firsthand demonstration of Quesada inking over his pencils. Supports changing the preset from glossy airbrush to black ink and directional hatching.
+joe-quesada-style	https://www.bartosgyorgy.com/interview-w-creators/joe-quesada-interview	Quesada describes layouts, pencils and composition. Cover example credits separate ink and color artists.
+glossy-comic-digital-art	https://guides.hmcpl.org/graphicnovels/fourcolorfundamentals	Historic comic book and four-color print context. Contemporary hybrids retain outlined structure and vary optical rendering and print finish.
+glossy-comic-digital-art	https://dev.epicgames.com/documentation/unreal-engine/reflections-environment-in-unreal-engine	Physical reference for gloss and broader rough reflections, used for rendering direction in generic comic hybrids.
+photorealistic-comic-ink-and-paint-hybrid	https://guides.hmcpl.org/graphicnovels/fourcolorfundamentals	Historic comic book and four-color print context. Contemporary hybrids retain outlined structure and vary optical rendering and print finish.
+photorealistic-comic-ink-and-paint-hybrid	https://dev.epicgames.com/documentation/unreal-engine/reflections-environment-in-unreal-engine	Physical reference for gloss and broader rough reflections, used for rendering direction in generic comic hybrids.
+drawing	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+drawing	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+caricature	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+caricature	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+charcoal-rendering	https://www.metmuseum.org/es/perspectives/materials-and-techniques-drawing-charcoal	Vine charcoal marks, stumping and lifting the medium.
+hyperrealistic-colored-pen-sketch	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+hyperrealistic-colored-pen-sketch	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+jarek-kubicki-style	https://kubicki.info/art-series/	Portfolio of strongly contrasting painted, photographic and graphic layers, including independent art series.
+jarek-kubicki-style	https://kubicki.artstation.com/	Artist's gallery, including dark, distressed Numbers imagery and more expressive studies.
+playful-hand-drawn-illustration	https://qbcentre.org.uk/illustration-collections	Open collection of examples of quick, lively children's illustration and spare narrative shapes. Generic presets select different mark and palette treatments.
+chinese-ink-drawing	https://education.asianart.org/wp-content/uploads/sites/6/2019/09/Brushstrokes.pdf	Asian Art Museum brushwork reference, handling dilute and concentrated ink and variation in pressure and speed.
+sketch	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+sketch	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+children-s-book-drawing	https://qbcentre.org.uk/illustration-collections	Open collection of examples of quick, lively children's illustration and spare narrative shapes. Generic presets select different mark and palette treatments.
+children-s-book-drawing	https://www.vam.ac.uk/collections/illustration	Book illustration collections and past masters anchored early printed and detailed storybook variants.
+vintage-children-s-book-drawing	https://www.vam.ac.uk/collections/illustration	Book illustration collections and past masters anchored early printed and detailed storybook variants.
+vintage-children-s-book-drawing	https://www.vam.ac.uk/articles/randolph-caldecotts-childrens-picture-books	Period examples and information on watercolor washes, reproduction and multi-block printed color in 19th-century storybooks.
+gris-grimly-style	https://grisgrimly.com/paintings/	Artist's watercolor and ink portfolio for spindly outlines, structural hatching and broken washes.
+tim-burton-style	https://www.moma.org/calendar/exhibitions/313	Retrospective frames Burton's graphic illustration, puppets, animation and elongated Pop Surrealist silhouettes.
+fashion-sketch	https://www.vam.ac.uk/event/1V1am3er06/adult-digital-workshop-22-june-2024	Fashion drawing reference foregrounding pose, line and the essential shapes of a look.
+fashion-sketch	https://www.youtube.com/watch?v=eOywBEqbn_g	The Met practical fashion illustration demonstration.
+loose-crosshatched-character-sketch	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+wojak-meme-sketch-style	https://knowyourmeme.com/memes/wojak	Archive of early simple monochrome digital reaction drawings. Prompt abstracts the low-resolution visual treatment.
+ink-pen-drawing	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+ink-pen-drawing	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+etching	https://printedpicture.artgallery.yale.edu/the-book/intaglio-and-planographic-printing	Yale's intaglio demonstrations and explanation of incised print lines.
+technical-drawing	https://www.deanza.edu/dmt/documents/books/egd_lamit/EGD_Chapter_6.pdf#page=25	Standard line appearance and weight, including dashed hidden contours.
+conte-pastel	https://www.npg.org.uk/collections/explore/glossary-of-art-terms/conte-crayon	Hard drawing medium of graphite and colored clay, with Conté drawings in the collection.
+crayola-colored-book-style	https://www.si.edu/object/nmah_1196565	Paraffin wax and colored pigment, with the original box showing coloring practice.
+bookplate-illustration	https://onlineexhibits.library.yale.edu/s/ex-libris/page/making	Documented progression from pen and wash to bookplate etching and aquatint.
+boulet-graphic-illustration	https://www.bouletcorp.com/about	Artist's independent comic archive, pen line rhythm and close observation.
+poe-inspired-illustration	https://emuseumapp.ad.oberlin.edu/objects/7645/once-upon-a-midnight-dreary-under-the-lamp-illustration-t	Museum example of Poe illustration, the Gothic atmosphere and use of shadow.
+poe-inspired-illustration	https://exhibitions.lib.udel.edu/drawing-connections/home/miscellaneous/	Gustave Doré's engraved illustrations for The Raven, described and contextualized.
+collector-storybook-illustration	https://www.vam.ac.uk/collections/illustration	Book illustration collections and past masters anchored early printed and detailed storybook variants.
+collector-storybook-illustration	https://www.vam.ac.uk/articles/randolph-caldecotts-childrens-picture-books	Period examples and information on watercolor washes, reproduction and multi-block printed color in 19th-century storybooks.
+saul-steinbeck-art	https://www.themorgan.org/drawings/item/404737	Likely referent Saul Steinberg, line as a subject, architectural training and graphic humor. The existing catalog spelling is preserved.
+saul-steinbeck-art	https://saulsteinbergfoundation.org/essay/pictorial-conceits/	Archive of Steinberg's ink drawings and humor through metaphor and graphic interventions.
+whimsical-illustration	https://qbcentre.org.uk/illustration-collections	Open collection of examples of quick, lively children's illustration and spare narrative shapes. Generic presets select different mark and palette treatments.
+whimsical-illustration	https://www.vam.ac.uk/collections/illustration	Book illustration collections and past masters anchored early printed and detailed storybook variants.
+doodle	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+doodle	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+very-simplistic-doodle	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+very-simplistic-doodle	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+beatrix-potter-style	https://www.vam.ac.uk/articles/introducing-beatrix-potter	Potter artwork includes watercolors over pencil, useful for the naturalist-study variant.
+beatrix-potter-style	https://www.nationaltrust.org.uk/discover/history/art-collections/the-stories-behind-the-works-of-beatrix-potter	Original illustrations and sketches in a collection maintained by the National Trust, useful for varied study and vignette compositions.
+beatrix-potter-style-2	https://www.vam.ac.uk/articles/introducing-beatrix-potter	Potter artwork includes watercolors over pencil, useful for the naturalist-study variant.
+beatrix-potter-style-2	https://www.nationaltrust.org.uk/discover/history/art-collections/the-stories-behind-the-works-of-beatrix-potter	Original illustrations and sketches in a collection maintained by the National Trust, useful for varied study and vignette compositions.
+lo-fi-art	https://www.metmuseum.org/de/essays/disney-cels	Cel line art and painted backgrounds. Lo-fi and cute presets combine palette, edge treatment and hand-painted cues.
+pastel-toned-cute-illustration-western-korean-hybrid	https://www.metmuseum.org/de/essays/disney-cels	Cel line art and painted backgrounds. Lo-fi and cute presets combine palette, edge treatment and hand-painted cues.
+glen-keane-style	https://www.awn.com/animationworld/glen-keane-talks-duet-and-legacy-disney-animation	Animator interview on a hand-drawn technique and drawing forms in motion.
+calligraphic-linework	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+calligraphic-linework	https://education.asianart.org/wp-content/uploads/sites/6/2019/09/Brushstrokes.pdf	Asian Art Museum brushwork reference, handling dilute and concentrated ink and variation in pressure and speed.
+traditional-marker-illustration	https://copic.jp/en/tutorials/coloring-basics	Manufacturer demonstrations of layering, blending and gradients.
+western-cel-shaded-illustration	https://www.metmuseum.org/de/essays/disney-cels	Cel line art and painted backgrounds. Lo-fi and cute presets combine palette, edge treatment and hand-painted cues.
+mad-magazine-cover-art	https://www.cincinnatiartmuseum.org/media/hsvpbucr/25_mad_largeprintlabels_final.pdf#page=109	Museum archive of MAD cover sketches and completed colored caricatures.
+stick-figure-child-drawing	https://www.npg.org.uk/schools-hub/drawing-techniques-and-materials	Drawing materials, preparatory sketches and observed forms. Generic presets vary line weight, finish, and density.
+stick-figure-child-drawing	https://www.nga.gov/educational-resources/process-and-product/process-and-product-drawing	Drawing examples and techniques from National Gallery of Art. Minimal presets are illustrative variants anchored in mark economy.
+photography	https://www.nga.gov/topics/photography	Curated collection connecting photographic exposure, subject framing, and fine-art intent.
+35mm-photography	https://cdn.downloads.lomography.com/downloads/quick-guide-to-analogue-photography-fa85d37c00f5fe80.pdf	Film types and formats overview. The two presets distinguish a standard small-format handheld look from softly enlarged print finish and grain.
+35mm-photography	https://125px.com/docs/film/kodak/e55-2003_08.pdf	Kodak technical data on 35 mm reversal film including fine grain, sharpness, color and density.
+adobe-lightroom-masterpiece	https://helpx.adobe.com/lightroom/desktop/edit-photos/edit-photos.html	Tone curve, selective texture, grading and masks documented by Adobe.
+analog-photography	https://cdn.downloads.lomography.com/downloads/quick-guide-to-analogue-photography-fa85d37c00f5fe80.pdf	Film types and formats overview. The two presets distinguish a standard small-format handheld look from softly enlarged print finish and grain.
+annie-leibovitz-portraiture	https://www.vogue.com/article/annie-leibovitz-portraits-interview-book	Artist interview and examples linking staging, location and photography to editorial storytelling.
+annie-leibovitz-portraiture	https://www.npg.org.uk/whatson/exhibitions/2008/annie-leibovitz/	Portraiture exhibition spanning personal and commissioned work.
+atmospheric-matte-painting	https://www.ilm.com/ilm-50-book-ian-failes-interview/	Industry account of visual effects history and matte-painting references. The preset emphasizes layered atmospheric perspective and photographic integration.
+atmospheric-matte-painting	https://www.ilm.com/star-trek-day/	Original productions combine painted terrain, miniature elements and live-action exposure to extend space seamlessly.
+backlit-portraiture	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/three-point-portraiture-lighting-and-beyond	Key, fill, backlight, and studio separation examples. Individual presets specify framing and light size.
+black-and-white-documentary	https://www.metmuseum.org/de/essays/early-documentary-photography	Museum history of documentary photography and candid snapshot-style street pictures.
+black-and-white-documentary	https://www.nationalgalleries.org/art-and-artists/glossary-terms/documentary-photography	Straightforward observational record of places and events, with period black-and-white examples.
+bleach-bypass-photography	https://www.kodak.com/en/motion/page/processing-techniques/	Kodak technical account of increased contrast, darker shadows and low saturation from silver retention.
+blue-hour-cinema	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/taking-pictures-at-dusk-and-at-night	Photographic examples and practical exposure differences at dusk and night.
+butterfly-lighting	https://www.profoto.com/us/en/still-photography/tips-tricks/how-to-create-butterfly-lighting	A centered elevated main light creates a small symmetrical shadow beneath the nose.
+candid-photography	https://www.metmuseum.org/de/essays/early-documentary-photography	Museum history of documentary photography and candid snapshot-style street pictures.
+cinematic-photography	https://files.commons.gc.cuny.edu/wp-content/blogs.dir/8374/files/2019/08/David-Bordwell-Kristin-Thompson-Jeff-Smith-Film-Art_-An-Introduction-Chapter-5-ok.pdf#page=30	Film studies text differentiates camera angle, composition and canted framing.
+commercial-beauty-photography	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/three-point-portraiture-lighting-and-beyond	Key, fill, backlight, and studio separation examples. Individual presets specify framing and light size.
+commercial-beauty-photography	https://www.profoto.com/us/en/still-photography/tips-tricks/choose-between-white-and-silver-beauty-dish	Manufacturer examples for directionality, modifier falloff, fashion and portrait lighting.
+editorial-photography	https://www.nationalgeographic.com/travel/article/do-your-pictures-tell-a-story	Photo editor discusses narrative framing and environmental context. The editorial variant uses deliberate arrangement and the documentary variant an observed moment.
+cross-process-photography	https://www.lomography.com/school/what-is-cross-processing-fa-bne2kolj	Explains different looks from exchanging negative-film and reversal-film development. The presets model different directions of this exchange.
+cross-process-photography	https://www.lomography.com/magazine/348689-cross-processing-expired-120-negative-film-in-e-6-chemicals	Color-negative film developed as slide film, pronounced magenta cast in this example.
+cross-processed-film-photography	https://www.lomography.com/school/what-is-cross-processing-fa-bne2kolj	Explains different looks from exchanging negative-film and reversal-film development. The presets model different directions of this exchange.
+cross-processed-film-photography	https://www.lomography.com/magazine/228890-kodak-edupe-35mm-6-iso-slide-duplicating-film-a-dive-in-a-blue-world	Cross-processed slide film example with green, yellow and orange shifts and pronounced grain.
+cyberpunk-photography	https://www.getty.edu/publications/neon/chapter-01/	Colored glass and emissive light as reference material for both urban gel-lit and source-focused photography presets.
+fish-eye-photography	https://www.usa.canon.com/newsroom/2026/20260204-lenses	Canon explains exaggerated distortion in circular and diagonal fisheye coverage.
+surveillance-camera-photo	https://www.axis.com/insights/topics/surveillance-video-compression	CCTV compression trade-offs and visual degradation.
+surveillance-camera-photo	https://whitepapers.axis.com/en-us/bitrate-control-for-ip-video	Security camera footage sharpness, bitrate and visual artifacts.
+direct-flash-photography	https://www.bhphotovideo.com/lit_files/95101.pdf#page=55	On-axis pop-up flash reference and shadow behavior against a background.
+dutch-angle-photography	https://files.commons.gc.cuny.edu/wp-content/blogs.dir/8374/files/2019/08/David-Bordwell-Kristin-Thompson-Jeff-Smith-Film-Art_-An-Introduction-Chapter-5-ok.pdf#page=30	Film studies text differentiates camera angle, composition and canted framing.
+full-body-photo	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/three-point-portraiture-lighting-and-beyond	Key, fill, backlight, and studio separation examples. Individual presets specify framing and light size.
+gq-photoshoot	https://www.gq.com/story/character-study-fall-fashion-portfolio	Published GQ editorial examples of styling, expressive garments and direct portrait framing.
+gq-photoshoot	https://www.gq.com/video/watch/behind-the-scenes-brad-pitt-george-clooneys-gq-cover-shoot	Publisher record of intentional cover styling and photography.
+hdr-photography	https://helpx.adobe.com/lightroom/desktop/edit-photos/hdr-panorama.html	Adobe describes merging bracketed exposures and preserving a greater tonal range.
+high-key-lighting-photography	https://www.hsmuniversity.org/us/course/phot-211-studio-lighting-ii/lesson-2-high-key-lighting	Contrast ratio and separate background and fill light in high-key photography.
+hitchcockian-photo	https://ogcma.byu.edu/Gathering%20Hitchcock%27s%20Psycho%20folder/Gunning_HitchcockPictureFrame.pdf#page=2	Film historian on viewpoint, accents, framing and the controlled revelation of information.
+film-noir	https://www.bfi.org.uk/sight-and-sound/features/how-french-birthed-film-noir	BFI film historian describes contrasted light bands, spotlight patterns and chiaroscuro staging in noir.
+film-noir-2	https://www.bfi.org.uk/sight-and-sound/features/how-french-birthed-film-noir	BFI film historian describes contrasted light bands, spotlight patterns and chiaroscuro staging in noir.
+instagram-model-glamour-photography	https://www.linkedin.com/business/learning/blog/career-success-tips/here-s-what-makes-a-good-social-media-headshot-and-how-to-take	Social profile framing, fill and natural light examples. The three informal presets use distinct viewpoints and near-axis light treatments.
+instagram-model-glamour-photography	https://www.maxim.com/news/celebrate-photographer-gilles-bensimon-with-his-greatest-maxim-photos/	Published editorial glamour portfolio consulted for warm directional light, tonal polish and focus. The prompt uses clothed fashion styling.
+art-photography	https://www.nga.gov/topics/photography	Curated collection connecting photographic exposure, subject framing, and fine-art intent.
+art-photography	https://www.vam.ac.uk/articles/alfred-stieglitz-pioneer-of-modern-photography	Museum essay on art photography, the Photo-Secession, deliberate composition and photographic perception.
+kodachrome	https://125px.com/docs/film/kodak/e55-2003_08.pdf	Kodak technical data on 35 mm reversal film including fine grain, sharpness, color and density.
+national-geographic-photography	https://www.nationalgeographic.com/travel/article/do-your-pictures-tell-a-story	Photo editor discusses narrative framing and environmental context. The editorial variant uses deliberate arrangement and the documentary variant an observed moment.
+motion-blur-photography	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/capturing-or-freezing-motion-in-photos	Shutter-dependent blur and motion contrast.
+natural-lighting-photography	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/three-point-portraiture-lighting-and-beyond	Key, fill, backlight, and studio separation examples. Individual presets specify framing and light size.
+neon-photography	https://www.getty.edu/publications/neon/chapter-01/	Colored glass and emissive light as reference material for both urban gel-lit and source-focused photography presets.
+low-key-photography	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/getting-started-with-one-light-low-key-portraits	Single light placement, limited fill and high light ratio.
+night-photography	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/taking-pictures-at-dusk-and-at-night	Photographic examples and practical exposure differences at dusk and night.
+peter-lindberghinspired-photography-style	https://gagosian.com/exhibitions/2014/peter-lindbergh/	Lindbergh retrospective and examples of emotionally direct fashion portraits and grayscale texture.
+photoshoot	https://www.bhphotovideo.com/explora/photography/tips-and-solutions/three-point-portraiture-lighting-and-beyond	Key, fill, backlight, and studio separation examples. Individual presets specify framing and light size.
+playboy-maxim-style-photoshoot	https://www.maxim.com/news/celebrate-photographer-gilles-bensimon-with-his-greatest-maxim-photos/	Published editorial glamour portfolio consulted for warm directional light, tonal polish and focus. The prompt uses clothed fashion styling.
+hyper-synthwave	https://explain.film/explainer-video-styles/neon-synthwave	Contemporary motion-graphics studio's example of the neon retro-future design vocabulary.
+selfie-photo	https://www.linkedin.com/business/learning/blog/career-success-tips/here-s-what-makes-a-good-social-media-headshot-and-how-to-take	Social profile framing, fill and natural light examples. The three informal presets use distinct viewpoints and near-axis light treatments.
+sin-city-photography	https://www.postmagazine.com/publications/2005/April-1-2005/COVER-STORY-SIN-CITY/	Production account of monochrome presentation, limited accent colors and postproduction compositing.
+sin-city-photography	https://www.awn.com/vfxworld/sin-city-bringing-graphic-novel-screen-literally	Making of the hard-edged graphic novel translation.
+soft-beauty-dish-portrait-rendering	https://www.profoto.com/us/en/still-photography/tips-tricks/choose-between-white-and-silver-beauty-dish	Manufacturer examples for directionality, modifier falloff, fashion and portrait lighting.
+streamer-glam-selfie-realism	https://www.linkedin.com/business/learning/blog/career-success-tips/here-s-what-makes-a-good-social-media-headshot-and-how-to-take	Social profile framing, fill and natural light examples. The three informal presets use distinct viewpoints and near-axis light treatments.
+supermodel-photoshoot	https://www.profoto.com/us/en/still-photography/tips-tricks/choose-between-white-and-silver-beauty-dish	Manufacturer examples for directionality, modifier falloff, fashion and portrait lighting.
+supermodel-photoshoot	https://www.metmuseum.org/es/press-releases/irving-penn-2016-exhibitions	Museum retrospective on the Vogue contributor's fashion work, constructed light, garment silhouette and studio portraiture.
+linkedin-pro-portrait	https://www.linkedin.com/blog/member/career/a-professional-photographers-guide-to-getting-the-right-linkedin-profile-photo	Platform's professional guide on framing, expression and lighting.
+sitcom-still	https://asset.routledge.com/fp-usermedia/uploadedFiles/Masteringmulticameratechniquesch3.pdf	Text on multicamera studio systems and lighting every visible angle at once.
+rembrandt-inspired-photography	https://www.profoto.com/gb/en/still-photography/tips-tricks/how-to-create-rembrandt-light	Small cheek triangle on the shadow side, made with a directional elevated light.
+stranger-things-inspired-art	https://www.motionpictures.org/2022/06/stranger-things-cinematographer-caleb-heymann-on-season-4s-monstrous-mayhem/	Cinematographer describes diffused period backlight, atmospheric glow and distinct looks.
+stranger-things-inspired-art	https://filmmakermagazine.com/115019-interview-cinematographer-caleb-heymann-stranger-thingss-season-4/	Cinematographer on retro film influences and designing separated colors and lighting atmospheres.
+vogue-magazine	https://www.metmuseum.org/es/press-releases/irving-penn-2016-exhibitions	Museum retrospective on the Vogue contributor's fashion work, constructed light, garment silhouette and studio portraiture.
+vogue-magazine	https://www.vogue.com/article/annie-leibovitz-portraits-interview-book	Record of commissioned fashion editorial and portrait approaches, guiding cover design cues.
+golden-hour-photography	https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/make-the-most-of-golden-hour-with-backlighting	Official Nikon exposure, low angles and edge warmth
+cinematic-tron	https://theasc.com/video/claudio-miranda-asc-tron-legacy/	Claudio Miranda on Tron Legacy lighting and camera look
+brett-weston-photography	https://www.slam.org/exhibitions/brett-weston-photographs/	Saint Louis Art Museum's original photographs
+brett-weston-photography	https://www.icp.org/browse/archive/collections/city-of-abstractions-brett-weston-in-new-york-1944-45	ICP collection of Weston’s modernist abstraction
+refined-social-media-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+halation-style	https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf#page=34	Film image structure, grain and optical scatter
+ethereal-memorial-portrait-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+high-angle-shot-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+translucency-focused-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+matrix-grading-photography	https://theasc.com/article/flashback-the-matrix-cinematography/	The ASC's original 1999 production reporting and color photography notes
+cosplay-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+outer-form-inner-imagery-interplay	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+studio-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+imperfections-driven-photography	https://www.kodak.com/content/products-brochures/Film/kodak-essential-reference-guide-for-filmmakers.pdf#page=34	Film image structure, grain and optical scatter
+high-contrast-photography	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+john-wick-inspired-neon-photography	https://britishcinematographer.co.uk/dan-laustsen-asc-dff-john-wick-chapter-4/	Dan Laustsen on the photographed practical colors and ambient lighting
+wes-anderson-photography	https://designmuseum.org/exhibitions-and-displays/wes-anderson-the-archives/10-unmissable-highlights-from-wes-anderson-the-archives	Design Museum archived sets and production design
+underwater-photography	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/how-to-photograph-underwater-like-a-pro-exposure-settings-composition-tips-and-more	Nikon optical contrast and color behavior below water
+mexico-color-grading	https://www.gouastudio.com/amcinman.pdf	Photography and cinematography fundamentals for operationalized catalog composites
+design	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+butcher-billy-style	https://www.behance.net/butcherbilly	Brazilian designer’s own illustration portfolio
+corporate-memphis	https://buck.co/work/facebook-alegria	BUCK’s original Alegria look developed for Facebook
+8-bit-style	https://archive.computerhistory.org/resources/access/text/2024/06/102739349-05-0002-acc.pdf#page=19	Computer History Museum guide to historical raster graphics
+kintsugi-inspired-digital-art	https://www.si.edu/collections/snapshot/beauty-broken-objects	Smithsonian collection notes and examples of real kintsugi
+soviet-propaganda-poster	https://assets.moma.org/documents/moma_catalogue_155_300330221.pdf#page=12	MoMA's Soviet avant-garde poster, typography and graphic compositions
+minecraft-style	https://www.minecraft.net/fi-fi/article/key-art-update	Official Minecraft update and contemporary block-built visual examples
+funko-pop-style	https://funko.com/	Original product photography and molded collectible catalog
+hyper-stylized-illustration	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival design range for the stylization branch of original hybrid presets
+graphic-flat-vector-travel-poster-illustration	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+ornamental-patterns-hyperrealism-portrait	https://www.cartoonart.org/a-treasury-of-animation-2025	Archival design range for the stylization branch of original hybrid presets
+flat-illustration	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+vector-art	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+bauhaus	https://www.bauhaus.de/besuchen/ausstellungen/on-type/	Bauhaus-Archiv exhibition on graphic modernism and basic forms
+poster-art	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+minimalist-line-art	https://www.bauhaus.de/besuchen/ausstellungen/on-type/	Bauhaus-Archiv exhibition on graphic modernism and basic forms
+minimalism	https://www.bauhaus.de/besuchen/ausstellungen/on-type/	Bauhaus-Archiv exhibition on graphic modernism and basic forms
+gradients	https://helpx.adobe.com/illustrator/using/gradients.html	Adobe technical examples of controlled and multistop gradients
+origami	https://pmc.ncbi.nlm.nih.gov/articles/PMC3593854/	Peer-reviewed paper construction and curved fold geometry
+3d-render	https://www.pixar.com/renderman	Pixar’s physically based production rendering and common geometry/material principles
+pixar-animation	https://www.pixar.com/renderman	Pixar’s physically based production rendering and common geometry/material principles
+cinematic-final-fantasy-3d-render	https://www.square-enix-games.com/en_GB/news/final-fantasy-vii-remake-interview/	Developer interview with photoreal geometry and set design imagery
+marble-sculpture	https://www.nps.gov/subjects/museums/upload/MHI_AppP_CeramicGlassStoneObjects.pdf#page=11	NPS museum handbook on the physical properties of stone sculpture
+playful-retro-pop	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf	MoMA historic poster collection for design, hierarchy and printed color
+low-poly	https://www.pixar.com/renderman	Pixar’s physically based production rendering and common geometry/material principles
+lego-minifigure	https://www.lego.com/cdn/cs/aboutus/assets/blte6c97bc4718a1848/Annual_Report_2003_ENG.pdf#page=20	LEGO original minifigure history and photography
+lego-set-style	https://www.lego.com/en-nz/history/articles/c-automatic-binding-bricks	LEGO construction brick geometry and development
+paper-cutout	https://www.tate.org.uk/art/art-terms/c/collage	Tate definition and examples of cut and layered artistic materials
+collage	https://www.tate.org.uk/art/art-terms/c/collage	Tate definition and examples of cut and layered artistic materials
+claymation	https://www.aardman.com/latest-news/2025/june/behind-the-craft-wallace-gromit-shot-on-iphone/	Aardman studio set and clay puppet examples
+mixed-media	https://www.tate.org.uk/art/art-terms/c/collage	Tate definition and examples of cut and layered artistic materials
+wallace-and-gromit-style	https://www.aardman.com/latest-news/2025/june/behind-the-craft-wallace-gromit-shot-on-iphone/	Aardman studio set and clay puppet examples
+muppets-style	https://collections.si.edu/search/results.htm?fq=name%3A%22Henson%2C+Jim%22&q=%22Puppets%22	Institutional collection records list felt, fabric, foam and original puppets.
+zelda-wind-waker-style	https://iwataasks.nintendo.com/interviews/wiiu/wind-waker/0/0/	Original developers describe bold toon rendering and building a coherent 3D world for the simple designs.
+ps1-graphics	https://www.copetti.org/projects/consoles/playstation/	Details fixed-point vertex positioning, low effective resolution and affine texture mapping. The presets distinguish the material study from the fixed gameplay-like composition.
+woodcut	https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-woodcut	Raised inked surface and carved white gaps, including woodcut demonstrations.
+contemporary-lithography	https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-lithograph	Lithographic crayon, tonal stone drawing and planographic printing.
+contemporary-lithography	https://www.nationalgalleries.org/art-and-artists/glossary-terms/lithography	Stone, zinc, crayon and tusche. Presets vary drawing marks and flat spot-color structure.
+variable-size-ben-day-dots-illustration	https://www.guggenheim.org/wp-content/uploads/2018/08/9009088_01-Interview-with-Roy-Lichtenstein-by-Louise-Averill-Svendsen.pdf#page=8	Artist discusses why comic-print dots and black boundaries produce optical midtones. The preset uses screened size variation specified by its existing label.
+contemporary-ukiyo-e	https://www.adachi-hanga.com/modern/index_en.html	Contemporary artists using traditional color woodblock production and washi.
+mosaic-art	https://www.getty.edu/publications/romanmosaics/introduction/	Institutional introduction to mosaics, materials, tesserae and geometry.
+stained-glass-flat-art	https://www.vam.ac.uk/articles/stained-glass-an-introduction	Composition from individual colored glass pieces and dark lead cames.
+isometric-3d-graphic	https://www.colorado.edu/program/ide/sites/default/files/attached-files/introductory_engineering_design_textbook_0_0.pdf#page=122	Isometric axis arrangement, parallel projection and equal scales from an engineering design textbook.
+quilling	https://media.vam.ac.uk/media/documents/legacy_documents/file_upload/34803_file.pdf#page=8	Quilled paper conservation and the structure of historical paper filigree.
+lowbrow-style	https://www.slcc.edu/exhibitions-collections/exhibitions/previous-exhibitions/lowbrow-art.aspx	Exhibition on underground comix, offbeat cartoons and Pop Surrealism.
+fortnite-style	https://www.youtube.com/watch?v=498KToofNf8	Original Epic artist's GDC presentation on stylistic changes and bold, readable rendering.
+coraline-stop-motion-style	https://www.laikahiddenworlds.com/coraline	Official production exhibit on miniature construction, replacement parts and original puppets.
+coraline-stop-motion-style	https://fidmmuseum.org/learn/articles/interview-coraline-costume-designer-deborah-cook	Costume designer describes creating miniature-scale textiles and tactile puppet costuming.
+kurzgesagt-style	https://kurzgesagt.org/what-we-do?visit=videos	Studio documents its vector illustration, legible geometric forms and vibrant palettes.
+modern-super-mario-nintendo-style	https://www.nintendo.com/sg/interview/aqmx/02.html	Developer interview on 3D models, expressive shaping and playful animation treatments.
+star-wars-the-clone-wars-style	https://www.theforce.net/latestnews/story/The_Clone_Wars_Press_Kit_Details_118261.asp	Archived press kit discusses the original show's aggressive angled compositions and stylized forms.
+star-wars-the-clone-wars-style	https://theforce.net/jedicouncil/interview/henrygilroyanddavefiloni.asp	Direct interview with Filoni on industrial design references and the show's look.
+m-c-escher-style	https://www.escherinhetpaleis.nl/en/about-escher/escher-today/belvedere?lang=en	Escher Museum's contradictory viewpoint example. The geometric repeat variant uses mathematically shared edges and the Escher variant makes perspective conflicts central.
+m-c-escher-style	https://www.escherinhetpaleis.nl/assets/files/kijkwijzer-vo-16-02-2022-eng.pdf	Museum's educational guide to impossible viewpoints and regular division of the plane.
+vignette-framed-central-composition	https://whitney.org/education/schools-educators/K-12/teaching-materials/activities/115	Museum educational material about figure-ground balance and the space surrounding an isolated silhouette.
+1960s-psychedelic-poster-art	https://www.cooperhewitt.org/2018/10/23/deliberately-disorienting/	Wes Wilson's Fillmore poster and its distorted compressed graphic forms.
+1960s-psychedelic-poster-art	https://cool.culturalheritage.org/coolaic/sg/bpg/annual/v29/bpga29-01.pdf	Conservation study of photo-offset lithography for 1960s concert posters. Supports changing the assumed screenprint finish.
+frutiger-aero	https://uwaterloo.ca/computer-museum/exhibits/frutiger-aero-future-2000s	Museum overview and period examples of glossy glass-like textures, round edges and nature cues.
+alex-grey-style	https://www.alexgrey.com/about	Artist describes the superimposition of anatomical, psychic and spiritual light layers as an x-ray-like visual device.
+vignette-tattoo-design-flat-print-format	https://collections.si.edu/search/detail/edanmdm%3Asaam_VR.1998.84.50A-F?print=yes	Historical tattoo flash sample book demonstrates legible isolated designs and firm outlines.
+vignette-sticker	https://www.youtube.com/watch?v=nVkrwKON--E	Adobe Creative Cloud demonstration of artwork arranged within a defined contour for die-cut stickers.
+icon-emoticon-vignette	https://m2.material.io/guidelines/style/icons.html	Google Material Design explains recognizable graphic construction and minimum display size.
+blueprint	https://cool.culturalheritage.org/coolaic/sg/bpg/annual/v14/bpga14-05.pdf	Conservation identification guide for architectural copy processes, including the white-line cyanotype blueprint.
+bold-painterly-impasto	https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/glossary/	Impasto retains visibly raised paint and application marks.
+the-mitchells-vs-the-machines-animation-style	https://blog.siggraph.org/2021/12/the-handmade-look-of-the-mitchells-vs-the-machines.html/	Production crew describes brush stroke shading, illustrated detail and performance-driven line accents.
+spider-verse-style	https://stg.imageworks.com/movies/spider-mantm-spider-verse	Studio describes screen tones, ink hatching and print offset as a tool for depth and focus.
+steampunk	https://apnews.com/article/5cde64fbb43a51b11347d1bcdb9c8a40	Photo documentation of the contemporary Victorian-industrial craft aesthetic, including brass and leather combinations.
+unreal-engine	https://dev.epicgames.com/documentation/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine	Epic documents bounced light and roughness-dependent reflections.
+jean-gabriel-domergue-style	https://www.festival-cannes.com/en/medialibrary/official-poster-of-the-1939-international-film-festival/	Official 1939 graphic preserves the painter's elegant silhouettes, restrained pattern and color relationships.
+jean-gabriel-domergue-style	https://www.bridgemaneducation.com/en/creator/21598/assets	Works by Domergue, including pochoir fashion plates and lithographs with a flat color finish.
+modern-lithography	https://www.metmuseum.org/es/perspectives/materials-and-techniques-printmaking-lithograph	Lithographic crayon, tonal stone drawing and planographic printing.
+modern-lithography	https://www.nationalgalleries.org/art-and-artists/glossary-terms/lithography	Stone, zinc, crayon and tusche. Presets vary drawing marks and flat spot-color structure.
+neon-based-drawing	https://www.getty.edu/publications/neon/chapter-01/	Construction and diffusion of actual illuminated tubes. Presets use these cues as electric drawn contours, two-color print highlights, or glass tubes.
+op-art-style	https://www.moma.org/collection/works/79998/	Bridget Riley's contrasting patterned lines produce illusory shimmering depth.
+overwatch-concept-art	https://newsroom.activisionblizzard.com/p/blizzard-dion-rogers-videogames-jobs-art	Blizzard's art director on stylization and careful scale.
+psychedelia-style	https://www.cooperhewitt.org/2018/10/23/deliberately-disorienting/	Wes Wilson's Fillmore poster and its distorted compressed graphic forms.
+psychedelia-style	https://www.sfmoma.org/artist/Victor_Moscoso/	Artist record describes a swirling array of optical colors and forms.
+playmobil	https://www.wipo.int/edocs/pubdocs/en/wipo-pub-1088-en-a-century-of-design-registrations-1925-2025.pdf#page=59	Design archive explains standardized small proportions, simplified appearance and modular construction.
+camille-walala-style	https://www.camillewalala.com/	Artist's own portfolio demonstrates high-chroma graphic planes and playful repeated geometric patterning.
+c-f-a-voysey-illustration	https://www.vam.ac.uk/articles/pattern-design-after-william-morris	V&A discussion of Voysey's flowering patterns and quiet palette.
+neon-halftone-retro-thriller-illustration	https://www.getty.edu/publications/neon/chapter-01/	Construction and diffusion of actual illuminated tubes. Presets use these cues as electric drawn contours, two-color print highlights, or glass tubes.
+neon-halftone-retro-thriller-illustration	https://www.guggenheim.org/wp-content/uploads/2018/08/9009088_01-Interview-with-Roy-Lichtenstein-by-Louise-Averill-Svendsen.pdf#page=8	Printed halftone principle as basis for the dark two-color graphic variant.
+topographic-linework-illustration	https://pubs.usgs.gov/gip/topomapping/topo.html	USGS maps and contour-line conventions.
+negative-space-focused-illustration	https://whitney.org/education/schools-educators/K-12/teaching-materials/activities/115	Museum educational material about figure-ground balance and the space surrounding an isolated silhouette.
+collectible-figure	https://americanhistory.si.edu/collections/object/nmah_1427221	Museum's molded plastic action-figure record and close views.
+tessellation-based-illustration	https://www.escherinhetpaleis.nl/en/about-escher/escher-today/belvedere?lang=en	Escher Museum's contradictory viewpoint example. The geometric repeat variant uses mathematically shared edges and the Escher variant makes perspective conflicts central.
+tessellation-based-illustration	https://www.escherinhetpaleis.nl/assets/files/kijkwijzer-vo-16-02-2022-eng.pdf	Museum's educational guide to impossible viewpoints and regular division of the plane.
+neon-sign-design	https://www.getty.edu/publications/neon/chapter-01/	Construction and diffusion of actual illuminated tubes. Presets use these cues as electric drawn contours, two-color print highlights, or glass tubes.
+plastic-arts-sculpture	https://www.kidrobot.com/collections/pop-culture-art-music	Manufacturer collection of artist-designed vinyl sculpture and its colored finishes.
+ps1-screenshot	https://www.copetti.org/projects/consoles/playstation/	Details fixed-point vertex positioning, low effective resolution and affine texture mapping. The presets distinguish the material study from the fixed gameplay-like composition.
+low-relief-sculpture	https://www.nationalgallery.org.uk/paintings/glossary/relief	Museum definition of shallow projection and relief depth.
+the-sims-game-screenshot	https://cdn-assets-ts4.pulse.ea.com/Guide/TheSims4_Players_Guide.pdf	Official visual examples of bright, softly modeled simulation rendering and angled environmental framing.
+animal-crossing-style	https://animalcrossing.nintendo.com/new-horizons/explore/	Rounded toy proportions, friendly localized colors and readable shallow spaces
+partial-wireframe-3d	https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/wireframe.html	Polygon edges shown as mesh topology alongside solid surfaces
+digital-painting	https://www.nga.gov/educational-resources/explore-basics-painting	Paint layering, visible brushwork and opaque and transparent coverage
+castlevania-concept-art	https://vgdensetsu.net/ayamikojima/	Illustrated Gothic art direction associated with Ayami Kojima
+sakimichan-style	https://www.deviantart.com/sakimichan/gallery	Artist's portfolio of luminous figure illustration and sweeping highlights
+scribble-fine-art	https://www.moma.org/collection/works/80088	Artwork using repeated loose linear gestures and changing mark density
+gris-grimly-inspired-hyperrealism	https://grisgrimly.com/paintings/	Artist's paint textures, organic silhouettes and theatrical distortion
+absolute-painterly-style	https://www.nga.gov/educational-resources/explore-basics-painting	Paint layering, visible brushwork and opaque and transparent coverage
+artgerm-style	https://www.deviantart.com/artgerm/gallery	Artist's line economy, high-finish forms and controlled reflecting colors
+artstation-masterpiece	https://seventeenth.artstation.com/	Focused staging and selectively finished professional portfolio illustration
+bastien-lecouffe-deharme-fantasy	https://deharme.artstation.com/	Artist's restrained palette and painted passages of partially obscured form
+bernie-wrightson-gothic	https://www.berniewrightson.com/galleries/frankenstein/	Pen-and-ink hatching and deeply layered black masses
+blacklight-style	https://library.si.edu/finding-aid/strange-brew-creating-fluorescent-pigments	Visible fluorescence from bright pigment against dark surroundings
+x-ray-style	https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging	Differential transmission and projection of overlapping internal densities
+brassai-night-photography	https://www.metmuseum.org/art/collection/search/288027	Gelatin-silver urban nocturne with bright lights and broad darkness
+character-design-illustration	https://www.charliebowater.net/new-gallery-1	Concept-art silhouette, costume and surface cues
+charlie-bowater-style	https://www.charliebowater.net/	Artist's concept and portrait work with controlled lighting and softly worked edges
+contemporary-fantasy-art	https://aleksi.artstation.com/	Fantasy illustration with recognizable silhouettes, expressive atmosphere and selective detail
+cosmic-horror-illustration	https://anto-finnstark.artstation.com/	Contemporary dark fantasy, haze and obscured forms as visual reference
+contemporary-commercial-illustration	https://morgangaynin.com/artists/victo-ngai/	Published commercial and editorial illustrations using flat depth, color and a visual idea
+editorial-illustration	https://morgangaynin.com/artists/victo-ngai/	Published commercial and editorial illustrations using flat depth, color and a visual idea
+cover-art	https://shop.posterhouse.org/the-art-of-the-b-movie-poster.html	Poster archive selection for bold silhouette, areas of rest and illustrated montage
+interplay-of-shadow-and-light	https://www.nga.gov/educational-resources/explore-basics-painting	Painting values and the interpretation of light and shadow
+interplay-of-shadow-and-light	https://www.rijksmuseum.nl/en/story/jewish-bride	Selective light and transitions into recessive shadows
+kekai-kotaki-style	https://wiki-en.guildwars.com/wiki/Category:Art_by_Kekai_Kotaki	Published concept art with strong masses and abbreviated painterly marks
+robin-eley-style	https://jpxstudios.com/work/projects/robin-eley	Exhibited painting series depicting translucent plastic and layered reflections
+dark-fantasy-illustration	https://aleksi.artstation.com/	Fantasy illustration with recognizable silhouettes, expressive atmosphere and selective detail
+gta-v-polished-cover-art	https://www.rockstargames.com/newswire/article/ak14o88385o817/grand-theft-auto-v-official-cover-art.html	Graphic contours, cinematic contrasts and smoothly modeled illustration
+expressive-character-illustration	https://loish.net/the-style-of-loish/	Character illustration driven by gesture, signal lines and grouped color
+splatterpunk-horror-illustration	https://www.simonandschuster.com.au/books/Paperbacks-from-Hell/Grady-Hendrix/9781594749810	Period cover artwork used to interpret the literary genre visually
+james-jean-style	https://www.jamesjean.com/	Artist's flowing intricate contours, washed color and decorative motifs
+victo-ngai-style	https://morgangaynin.com/artists/victo-ngai/	Artist portfolio of ornamental drawing, interlocking patterns and compressed depth
+kay-nielsen-style	https://www.mfa.org/exhibitions/kay-nielsens-enchanted-vision	Original decorative book illustration using elongation and quiet negative space
+hyper-stylized-digital-painting	https://seventeenth.artstation.com/	Color blocking and visible digital shaping in concept-paint portfolios
+movie-digital-art	https://dev.epicgames.com/community/learning/tutorials/l0W0e/creating-a-stylized-cinematic-scene-in-unreal-engine-5-production-workflow-case-study	Film-like placement of motivated lighting, staging and environment
+rossdraws-style	https://rossdraws.artstation.com/projects	Artist's bright chromatic transitions and selective edge accents
+loish-ultrarealism	https://loish.net/the-style-of-loish/	Artist's stylized line and palette, with added texture treatment indicated by inherited preset
+j-c-leyendecker-style	https://americanillustration.org/project/jc-leyendecker/	Illustrations with grouped directional brush strokes, tailored angular folds and controlled colors
+ismail-inceoglu-style	https://seventeenth.artstation.com/projects/b5ayJn	Artist's atmospheric digital painting and contrast of graphic forms with textured edges
+faceted-painterly-digital-painting	https://seventeenth.artstation.com/	Color blocking and visible digital shaping in concept-paint portfolios
+sharp-lined-glossy-semi-realistic-portrait	https://www.deviantart.com/artgerm/gallery	Semi-realistic modeling under clean contours and sharp painted highlights
+aleksi-briclot-and-sparth-inspired-art	https://aleksi.artstation.com/	Briclot's character and environment silhouettes
+aleksi-briclot-and-sparth-inspired-art	https://conceptartworld.com/artists/nicolas-bouvier/	Sparth's geometric placement and atmosphere
+marvel-rivals-character-design-painterly-comic-illustration	https://www.marvelrivals.com/devdiaries/20250421/40954_1228989.html	Developer demonstration of sharp diagonals and comic-inspired shape hierarchy
+crisp-semi-realistic-anime-illustration	https://kuvshinov_ilya.artstation.com/projects	Artist's concise facial drawing and controlled plane changes
+glossy-semi-realistic	https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html	Clear-coat sheen, organic translucency and directional reflections
+ilya-kuvshinov-style	https://kuvshinov_ilya.artstation.com/projects	Artist's concise facial drawing and controlled plane changes
+luminous-pastel	https://www.nga.gov/stories/articles/edgar-degass-experiments-pastel-and-watercolor	Scumbled pastel build-up and contrast between pigment layers
+melancholic-hyperrealism	https://www.guggenheim.org/artwork/movement/photorealism	Fidelity to photographic edges and lighting, used as a basis for three distinct treatments
+mtg-magic-the-gathering-style	https://aleksi.artstation.com/	Fantasy illustration with recognizable silhouettes, expressive atmosphere and selective detail
+mtg-magic-the-gathering-style	https://www.caseygerbercreative.com/magic-the-gathering	Magic card-art direction and clarity at card scale
+tom-bagshaw-inspired-digital-painting	https://www.mostlywanted.com/	Artist's dark, digitally painted figures and rich accent colors
+action-movie-poster-with-diagonal-speed-strokes	https://shop.posterhouse.org/the-art-of-the-b-movie-poster.html	Poster archive selection for bold silhouette, areas of rest and illustrated montage
+painting	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+abstract-expressionism	https://www.moma.org/collection/terms/abstract-expressionism/the-processes-and-materials-of-abstract-expressionist-painting	All-over gesture, poured paint and material variation
+academic-precision-realism	https://www.nga.gov/educational-resources/lesson-painting-community-portraits	Comparative painted portrait modeling, transitions and proportion
+acrylic-dreamscape	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+adventure-illustration	https://www.illustrationhistory.org/artists/n-c-wyeth	Illustrated adventure books, staged depth and readable action
+agnes-cecile-style	https://agnescecile.com/about/	Artist's expressive watercolor portraits on paper
+airbrush-fantasy	https://www.borisjulie.com/	Airbrush-like color gradations and high-focus light in fantasy illustration
+van-gogh-style	https://www.metmuseum.org/perspectives/van-goghs-materials-and-process	Brush marks, pigment pairings and technique
+monet-style	https://publications.artic.edu/renoir/reader/monet/section/135621	Technical examination of broken brush strokes and color in an oil painting
+wet-on-wet-watercolor-ink-painting	https://www.nga.gov/stories/articles/edgar-degass-experiments-pastel-and-watercolor	Watercolor behavior and deliberately preserved openings
+alphonse-mucha-masterwork	https://www.muchafoundation.org/en/exhibitions/current-future-exhibitions/exhibition/alphonse-mucha-pioneer-of-modern-graphic-design-seoul	Art Nouveau poster contour and integrated ornament
+anato-finnstark-style	https://anto-finnstark.artstation.com/	Artist's dark silhouettes, atmospheric shapes and limited light
+rembrandt-painting	https://www.rijksmuseum.nl/en/story/jewish-bride	Surface evidence for localized impasto, warmth and shading
+art-deco-gold-highlights	https://www.metmuseum.org/essays/french-art-deco	Art Deco geometry and controlled luxury finishes
+ashley-wood-illustration	https://www.outregallery.com/blogs/exhibitions/ashley-wood-14-nov-5-dec-2025	Original oil paintings, scraping, abstracted contours and muted color
+tenebrism	https://www.nga.gov/educational-resources/explore-basics-painting	Painting values and the interpretation of light and shadow
+tenebrism	https://www.rijksmuseum.nl/en/story/jewish-bride	Selective light and transitions into recessive shadows
+chiaroscuro	https://www.nga.gov/educational-resources/explore-basics-painting	Painting values and the interpretation of light and shadow
+chiaroscuro	https://www.rijksmuseum.nl/en/story/jewish-bride	Selective light and transitions into recessive shadows
+bill-sienkiewicz-expressionism	https://www.wordsandpictures.org/Elektra/elektra18.html	Comic art pages mixing ink, painting and abrupt shape changes
+graffiti-painting	https://www.moma.org/d/c/exhibition_catalogues/W1siZiIsIjMwMDA2Mjk5MCJdLFsicCIsImVuY292ZXIiLCJ3d3cubW9tYS5vcmcvY2FsZW5kYXIvZXhoaWJpdGlvbnMvMTc2NCIsImh0dHBzOi8vd3d3Lm1vbWEub3JnL2NhbGVuZGFyL2V4aGliaXRpb25zLzE3NjQ%2FbG9jYWxlPWVuIiwiaSJdXQ.pdf?sha=9f4a66f91a62b373#page=100	Graffiti and popular visual culture examples from the museum exhibition
+boris-vallejo-style	https://www.borisjulie.com/	Airbrush-like color gradations and high-focus light in fantasy illustration
+brushwork-emphasis	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+pin-up	https://www.artnet.com/artists/gil-elvgren/	Mid-century calendar-illustration reference and baseline for the modern variant
+2020s-pin-up	https://www.artnet.com/artists/gil-elvgren/	Mid-century calendar-illustration reference and baseline for the modern variant
+hyperrealism	https://www.guggenheim.org/artwork/movement/photorealism	Fidelity to photographic edges and lighting, used as a basis for three distinct treatments
+ultrarealism	https://www.guggenheim.org/artwork/movement/photorealism	Fidelity to photographic edges and lighting, used as a basis for three distinct treatments
+casey-baugh-style	https://caseybaugh.com/	Artist's soft edges, quiet darks and highly localized illumination
+commercial-illustration	https://americanillustration.org/project/jc-leyendecker/	Crisp illustrated advertising and reduction for publication
+giallo-poster-art	https://haarchive.com/archive/collection/italy-horror-posters/	Original Italian poster layouts, suspenseful crops and bright accents
+grindhouse-poster-illustration	https://shop.posterhouse.org/the-art-of-the-b-movie-poster.html	Poster archive selection for bold silhouette, areas of rest and illustrated montage
+cubism	https://www.metmuseum.org/essays/cubism	Multiple viewpoints, flattened space and analytical faceting
+carne-griffiths-style	https://www.carnegriffiths.com/originals	Artist's original ink and tea work on paper
+jackson-pollock-style	https://www.moma.org/collection/terms/abstract-expressionism/the-processes-and-materials-of-abstract-expressionist-painting	All-over gesture, poured paint and material variation
+jackson-pollock-style	https://www.moma.org/collection/works/78386	Paint streams, ground color and interlocking marks in One: Number 31
+watercolor-painting	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+contemporary-oil-painting	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+pop-art	https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/andy-warhol-gold-marilyn-monroe-1962/	Graphic reduction of commercial imagery and forceful flat color
+thick-brushstrokes-painting	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+ashcan-school-style	https://www.nga.gov/research/publications/american-paintings-1900-1945/building-collection-robert-henri-and-his-circle	Short brushwork and everyday subjects of the Ashcan circle
+charles-tunnicliffe-style	https://www.orielmon.org/en/collections/charles-tunnicliffe	Studies, ink work and watercolor by Tunnicliffe
+cloisonnism	https://catalogues.vangoghmuseum.com/contemporaries-of-van-gogh-1/cat06	Emile Bernard and the use of simplified regions bounded by line
+salvador-dali-style	https://www.moma.org/collection/works/79018	Clear perspectival illusion, long cast shadows and dream imagery
+contemporary-gothic-art	https://anto-finnstark.artstation.com/	Contemporary dark fantasy, haze and obscured forms as visual reference
+norman-rockwell-style	https://virtual.nrm.org/wp-content/uploads/2024/11/NRM_ProcessProduct_Curriculum.pdf#page=3	Rockwell's staging and translation from photographs into narrative painting
+edvard-munch-style	https://www.moma.org/collection/works/60075	Expressive curvilinear recession and emotionally charged simplification
+modern-klimt-inspired-flat-collage-art	https://www.belvedere.at/en/stories/why-did-gustav-klimt-use-gold	Gold grounds, closely packed ornament and patches of modeled form
+henri-matisse-style	https://www.moma.org/calendar/exhibitions/1429	Scissor-cut colored paper, rhythm and figure-ground relationships
+andy-warhol-style	https://www.moma.org/collection/works/61240	Reused silkscreen image, repeated changes in artificial color and registration
+impasto	https://www.nga.gov/educational-resources/process-and-product/process-and-product-painting	Medium-specific handling of pigment, surface, paint thickness and transparency
+orthochromatic-plate-photography	https://www.ilfordphoto.com/amfile/file/download/file/1948/product/1658/#page=2	ILFORD comparison of orthochromatic and panchromatic sensitivity
+panchromatic-fine-grain	https://www.ilfordphoto.com/amfile/file/download/file/1948/product/1658/#page=2	ILFORD comparison of orthochromatic and panchromatic sensitivity
+autochrome-lumiere-plate	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+autochrome-lumiere-plate	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+three-strip-dye-transfer-cinema	https://filmcolors.org/timeline-entry/1301/	University of Zurich historical film color project on Technicolor No. IV
+ultraviolet-fluorescence-photography	https://www.nikonusa.com/learn-and-explore/c/nikon-creators/photographing-nature-on-a-different-wavelength	Nikon's infrared practice and transmission references
+near-infrared-false-color	https://www.nikonusa.com/learn-and-explore/c/nikon-creators/photographing-nature-on-a-different-wavelength	Nikon's infrared practice and transmission references
+long-wave-thermal-imaging	https://www.flir.com/en-au/discover/industrial/picking-a-thermal-color-palette/	Thermal palette definitions and false-color mapping examples
+cyanotype-contact-photogram	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+cyanotype-contact-photogram	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+gold-toned-albumen-print	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+gold-toned-albumen-print	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+gold-toned-albumen-print	https://historicengland.org.uk/images-books/archive/collections/photographs/historic-photographic-processes/	Documented historic archive samples and materials
+salted-paper-photograph	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+salted-paper-photograph	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+salted-paper-photograph	https://historicengland.org.uk/images-books/archive/collections/photographs/historic-photographic-processes/	Documented historic archive samples and materials
+carbon-transfer-photograph	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+carbon-transfer-photograph	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+carbon-transfer-photograph	https://historicengland.org.uk/images-books/archive/collections/photographs/historic-photographic-processes/	Documented historic archive samples and materials
+platinum-palladium-photograph	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+platinum-palladium-photograph	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+bromoil-photograph	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+daguerreotype-silver-plate	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+daguerreotype-silver-plate	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+collodion-ambrotype	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+collodion-ambrotype	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+wet-plate-tintype	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+wet-plate-tintype	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+dry-gelatin-glass-plate	https://www.vam.ac.uk/articles/photographic-processes	V&A survey and object examples for historic camera and print processes
+dry-gelatin-glass-plate	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+dry-gelatin-glass-plate	https://historicengland.org.uk/images-books/archive/collections/photographs/historic-photographic-processes/	Documented historic archive samples and materials
+peel-apart-instant-film	https://polaroid.mitmuseum.org/transcripts/	MIT Museum oral histories on instant film systems
+hand-worked-integral-instant-film	https://polaroid.mitmuseum.org/transcripts/	MIT Museum oral histories on instant film systems
+hand-worked-integral-instant-film	https://time.com/3502581/early-polaroids-a-photographer-plays-with-the-sx-70/	LIFE archive examples of early SX-70 manipulation
+silver-dye-bleach-print	https://archive.artic.edu/irvingpennarchives/silver/	Art Institute of Chicago on silver dye-bleach prints
+cool-e6-slide-film	https://www.kodak.com/en/still-film/product/professional/ektachrome-e100-film/	Kodak E100 transparency film response and exposure
+push-processed-silver-grain	https://www.kodak.com/en/motion/page/push-pull-processing/	Kodak on pushing film, response and image grain
+tungsten-film-in-daylight	https://www.kodak.com/en/motion/product/camera-films/vision3-500t-color-negative-film-5219-7219/	Kodak tungsten-balanced film and daylight color correction
+low-pressure-sodium-illumination	https://en.wikipedia.org/wiki/Gas-discharge_lamp	Emitted spectra of major gas-discharge sources, used with the documented scope of artificial light in film
+mercury-vapor-color-cast	https://en.wikipedia.org/wiki/Gas-discharge_lamp	Emitted spectra of major gas-discharge sources, used with the documented scope of artificial light in film
+window-bounce-daylight	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+overhead-softbox-photography	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+double-diffused-book-light	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+stripbox-specular-photography	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+skirted-softbox-falloff	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+low-angled-theatre-footlights	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+pattern-projection-photography	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on modifiers and source geometry
+slow-sync-color-smear	https://static.nikonusa.com/pdf/nikonschool/sun.pdf#page=11	Nikon School on timing and ambient exposure
+rear-curtain-kinetic-flash	https://static.nikonusa.com/pdf/nikonschool/sun.pdf#page=11	Nikon School on timing and ambient exposure
+multiflash-chronophotography	https://www.metmuseum.org/art/collection/search/281773	Edgerton’s original multi-flash photograph
+follow-pan-exposure	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/the-joy-of-long-exposure-photography	Photographic examples of long exposures and camera-dependent movement
+radial-zoom-burst	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/the-joy-of-long-exposure-photography	Photographic examples of long exposures and camera-dependent movement
+petzval-swirl-bokeh	https://www.lomography.com/art-lenses	Optical manufacturer examples of Petzval’s swirl
+triplet-soap-bubble-bokeh	https://www.meyer-optik-goerlitz.com/en/stories-friends/tips/trioplan-100-f2.8-ii-how-the-soap-bubble-bokeh-is-created	Manufacturer’s examples and explanation of bubble bokeh
+anamorphic-oval-bokeh	https://cookeoptics.com/lens/anamorphic-i-s35/	Anamorphic optics and oval bokeh
+uncoated-lens-veiling-glare	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on lens behavior, focus and diffusion
+behind-the-lens-silk-net	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on lens behavior, focus and diffusion
+split-field-diopter-cinema	https://theasc.com/post/shot-craft/deep-focus-diopters/	American Cinematographer’s direct examples of split-field diopters
+oblique-scheimpflug-focus	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on lens behavior, focus and diffusion
+bent-lens-spot-focus	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on lens behavior, focus and diffusion
+close-up-achromat-optics	https://theasc.com/article/shot-craft-a-closer-look-at-close-up-attachments/	American Cinematographer on corrected close-up lenses
+macro-focus-stacking	https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7sm3/articles/00342633	Sony on focal bracketing and stacking
+pinhole-long-exposure	https://www.eastman.org/photographic-processes-video-series-glossary	George Eastman Museum practical explanations and process identification
+pinhole-long-exposure	https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/the-joy-of-long-exposure-photography	Photographic examples of long exposures and camera-dependent movement
+swing-lens-shifted-perspective	https://www.gouastudio.com/amcinman.pdf	American Cinematographer Manual on lens behavior, focus and diffusion
+slit-scan-time-photography	https://www.jaymarkjohnson.com/exhibition/146/press_release/	Slit-scan photographer’s exhibition and one dimension recorded as time
+reduction-linocut-relief	https://legacyweb.philamuseum.org/doc_downloads/conservation/DescriptiveTerminologyforArtonPaper.pdf#page=132	Relief printmaking
+katazome-indigo-stencil	https://www.cooperhewitt.org/2018/09/08/between-plants-and-people/	Stencil resist dyeing
+katazome-indigo-stencil	https://www.cooperhewitt.org/katagami-interactive-detail-viewer/	Stencil resist dyeing
+letterpress-broadside-illustration	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Relief printmaking
+letterpress-broadside-illustration	https://legacyweb.philamuseum.org/doc_downloads/conservation/DescriptiveTerminologyforArtonPaper.pdf#page=132	Relief printmaking
+two-color-risograph-overprint	https://gradlab.mica.edu/RisoPrinting	Risograph spot color
+two-color-risograph-overprint	https://lib.utah.edu/collections/book-arts/risograph.php	Risograph spot color
+cmyk-silkscreen-separation	https://lccprintmaking.myblog.arts.ac.uk/files/2020/04/cmyk-prep.pdf#page=1	Screenprint color separation
+cmyk-silkscreen-separation	https://artprint.umbc.edu/wp-content/uploads/sites/513/2019/04/CMYK-Halftone.pdf#page=1	Screenprint color separation
+chiaroscuro-endgrain-engraving	https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html	Wood engraving and chiaroscuro
+chiaroscuro-endgrain-engraving	https://www.metmuseum.org/essays/the-printed-image-in-the-west-woodcut	Wood engraving and chiaroscuro
+copperplate-mezzotint	https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html	Intaglio printmaking
+copperplate-mezzotint	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Intaglio printmaking
+sugar-lift-aquatint	https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html	Intaglio printmaking
+sugar-lift-aquatint	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Intaglio printmaking
+drypoint-burr-print	https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html	Intaglio printmaking
+drypoint-burr-print	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Intaglio printmaking
+soft-ground-texture-etching	https://istitutocentraleperlagrafica.cultura.gov.it/tecniche-incisorie/glossary-of-engraving-techniques-20386.html	Intaglio printmaking
+soft-ground-texture-etching	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Intaglio printmaking
+blind-embossed-cotton-paper	https://char.txa.cornell.edu/MEDIA/PRINT/print.htm	Relief printmaking
+blind-embossed-cotton-paper	https://legacyweb.philamuseum.org/doc_downloads/conservation/DescriptiveTerminologyforArtonPaper.pdf#page=132	Relief printmaking
+suminagashi-ink-marbled-paper	https://www.metmuseum.org/perspectives/playing-with-paper	Japanese paper marbling
+ebru-pigment-marbling	https://ich.unesco.org/en/RL/traditional-turkish-art-of-ebru-00644	Turkish paper marbling
+gel-plate-painterly-monotype	https://www.moma.org/collection/terms/monotype	Gel-plate monotype
+gel-plate-painterly-monotype	https://d2r0txsugik6oi.cloudfront.net/neon/resource/concordart/files/Drummond_Gel%20Plate%20Printing%20Class%20Materials%20List_rev%281%29.pdf#page=1	Gel-plate monotype
+tannin-eco-transfer-print	https://www.wsd.org.uk/wp-content/uploads/2025/08/J295-Natural-Dyes.pdf#page=2	Botanical contact transfer
+tannin-eco-transfer-print	https://fibreschool.ca/how-to/dyes-nextgen/guides/eco-printing/index.html	Botanical contact transfer
+najeonchilgi-shell-lacquer	https://www.metmuseum.org/ko/press-releases/shell-and-resin-2021-exhibitions	Korean shell-inlaid lacquer
+sun-faded-anthotype	https://qm.org.qa/en/calendar/introduction-to-anthotype-photography/	Plant-pigment photography
+sun-faded-anthotype	https://www.knma.org/whats-on/workshops/anthotype-printmaking-workshop/	Plant-pigment photography
+chlorophyll-leaf-contact-picture	https://collection.ncartmuseum.org/objects/11208/memories-of-tuol-sleng-museum-3	Leaf photography
+chlorophyll-leaf-contact-picture	https://regeneration.aarome.org/artists/binh-danh	Leaf photography
+amate-bark-paper-painting	https://mexicanmuseum.org/learn/activities/amate-painting/	Mexican bark-paper painting
+amate-bark-paper-painting	https://mexic-artemuseum.org/wp-content/uploads/2020/10/Papel-Picado-Slideshow.pdf#page=5	Mexican bark-paper painting
+burnished-leather-pyrography	https://makezine.com/projects/leather-pyrography/	Leather pyrography
+copper-photogravure-impression	https://printedpicture.artgallery.yale.edu/the-book/photography-in-ink-relief-and-intaglio-printing	Copperplate photogravure
+copper-photogravure-impression	https://www.getty.edu/conservation/publications_resources/pdf_publications/pdf/atlas_photogravure.pdf#page=8	Copperplate photogravure
+painterly-gum-print	https://www.vam.ac.uk/articles/photographic-processes	Gum photographic print
+painterly-gum-print	https://www.youtube.com/watch?v=jzzsw1hR9G8	Gum photographic print
+raised-flock-screen-transfer	https://www.vam.ac.uk/articles/flock-wallpaper	Flock print surface
+cuerda-seca-tilework	https://www.metmuseum.org/art/collection/search/445345	Cuerda seca glazes
+sgraffito-slipware-drawing	https://moco.or.jp/en/intro/guidance/	Sgraffito slipware
+sgraffito-slipware-drawing	https://www.metmuseum.org/art/collection/search/467081	Sgraffito slipware
+raku-crackle-glaze	https://ceramicsatlas.com/firing-method/western-raku/	Western raku firing
+raku-crackle-glaze	https://risdmuseum.org/visitor-guide/surface-contemporary-ceramics	Western raku firing
+delft-underglaze-cobalt	https://delftsaardewerk.nl/en/discover/what-is-delftware	Delftware tin glaze
+delft-underglaze-cobalt	https://www.rijksmuseum.nl/en/research/our-research/fine-and-decorative-arts/decorative-arts/delftware	Delftware tin glaze
+incised-celadon-porcelain	https://www.metmuseum.org/es/essays/goryeo-celadon	Incised celadon glaze
+incised-celadon-porcelain	https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/publications/pdfs/decorative-arts-part-ii.pdf#page=46	Incised celadon glaze
+cloisonne-copper-wire-enamel	https://www.vam.ac.uk/articles/metalworking-techniques	Enamel on metal
+cloisonne-copper-wire-enamel	https://www.pure.ed.ac.uk/ws/portalfiles/portal/4059338/Playing_with_Fire_EducationPanels.pdf#page=4	Enamel on metal
+plique-a-jour-translucent-enamel	https://www.vam.ac.uk/articles/metalworking-techniques	Enamel on metal
+plique-a-jour-translucent-enamel	https://www.pure.ed.ac.uk/ws/portalfiles/portal/4059338/Playing_with_Fire_EducationPanels.pdf#page=4	Enamel on metal
+champleve-bronze-enamel	https://www.vam.ac.uk/articles/metalworking-techniques	Enamel on metal
+champleve-bronze-enamel	https://www.pure.ed.ac.uk/ws/portalfiles/portal/4059338/Playing_with_Fire_EducationPanels.pdf#page=4	Enamel on metal
+foil-backed-glass-folk-painting	https://folkartmuseum.org/exhibitions/foiled-tinsel-painting-in-america/	Foil-backed reverse glass
+foil-backed-glass-folk-painting	https://collection.folkartmuseum.org/objects/128/tinsel-painting	Foil-backed reverse glass
+verre-eglomise-gilded-glass	https://data.fitzmuseum.cam.ac.uk/id/terminology/term-29036	Reverse-gilded glass
+verre-eglomise-gilded-glass	https://www.vam.ac.uk/articles/a-z-of-glass	Reverse-gilded glass
+silverpoint-prepared-panel-study	https://www.npg.org.uk/collections/explore/glossary-of-art-terms/silverpoint	Metalpoint drawing
+silverpoint-prepared-panel-study	https://www.metmuseum.org/it/perspectives/materials-and-techniques-drawing-metalpoint	Metalpoint drawing
+burnished-gold-gesso-panel	https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/know-your-paintings-deterioration.html	Burnished gold panel
+burnished-gold-gesso-panel	https://www.icon.org.uk/conservation-hub/caring-for-your-collections/frames-and-gilding.html	Burnished gold panel
+egg-tempera-panel-painting	https://www.npg.org.uk/schools-hub/painting-media-and-techniques	Tempera on panel
+translucent-encaustic-wax	https://publications.gc.ca/collections/collection_2019/pch/CH57-4-6-10-2018-eng.pdf#page=12	Encaustic painting
+buon-fresco-lime-plaster	https://www.nationalgallery.org.uk/paintings/glossary/fresco	True fresco
+polished-scagliola-inlay	https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=work&subjectid=300014963	Plaster inlay
+polished-scagliola-inlay	https://www.palazzospinelli.org/argomed/scheda-argomed-eng.asp?ID=1801	Plaster inlay
+florentine-pietra-dura	https://www.vam.ac.uk/articles/how-was-it-made-pietre-dure	Hardstone inlay
+florentine-pietra-dura	https://www.metmuseum.org/exhibitions/listings/2008/pietre-dure	Hardstone inlay
+intarsia-wood-veneer	https://www.getty.edu/vow/AATFullDisplay?find=wet-onwet&logic=AND&note=painting&page=1&subjectid=300053852	Wood inlay and marquetry
+intarsia-wood-veneer	https://www.getty.edu/publications/rococo/catalogue/11/	Wood inlay and marquetry
+repousse-tooled-copper	https://www.vam.ac.uk/articles/metalworking-techniques	Repoussé and chasing
+hand-cut-felt-applique	https://royal-needlework.org.uk/wp-content/uploads/2021/12/DIPLOMA-Applique-Brief-2021-2022-MASTER.pdf#page=1	Appliqué stitching
+crewel-wool-embroidery	https://www.vam.ac.uk/articles/embroidery-styles-an-illustrated-guide	Crewel wool
+crewel-wool-embroidery	https://rsnstitchbank.org/stitch/long-and-short-stitch	Crewel wool
+counted-blackwork-embroidery	https://royal-needlework.org.uk/wp-content/uploads/2021/12/CERTIFICATE-Blackwork-Brief-MASTER-2021-2022.pdf#page=1	Counted blackwork
+bargello-flame-stitch	https://rsnstitchbank.org/stitch/florentine-stitch	Counted flame stitch
+bargello-flame-stitch	https://www.vam.ac.uk/articles/embroidery-styles-an-illustrated-guide	Counted flame stitch
+raised-trapunto-quilting	https://www.trc-leiden.nl/trc-needles/techniques/patchwork-and-quilting/trapunto	Padded quilting
+raised-trapunto-quilting	https://www.vam.ac.uk/articles/an-introduction-to-quilting-and-patchwork	Padded quilting
+kintsugi-stoneware-mosaic	https://www.si.edu/collections/snapshot/beauty-broken-objects	Gold lacquer ceramic repair
+high-warp-weft-tapestry	https://www.vam.ac.uk/articles/what-is-tapestry	High-warp tapestry structure
+high-warp-weft-tapestry	https://resources.metmuseum.org/resources/metpublications/pdf/Two_Riddles_of_the_Queen_of_Sheba_Technical_Notes_The_Metropolitan_Museum_Journal_v_6_1972.pdf#page=1	High-warp tapestry structure
+split-rattan-wicker-relief	https://www.horniman.ac.uk/object/1973.403/	Rattan cane weaving
+layered-multiplane-animation	https://www.waltdisney.org/multiplane-classroom-kit	Walt Disney Family Museum on layered planes
+hand-inked-cel-registration	https://disneyanimation.com/team/ink--paint/	Disney's ink and paint department on traditional cel production
+xerographic-cel-animation	https://www.waltdisney.org/blog/making-101-dalmatians	Museum documentation of pencil-to-cel xerography
+two-strip-color-animation	https://www.eastman.org/technicolor/technology/two-color-process	George Eastman Museum account of two-color Technicolor
+midcentury-limited-animation-forms	https://www.cartoonart.org/a-treasury-of-animation-2025	Archive of drafts and finished animation materials across visual periods
+gouache-rotoscope-animation	https://journals.sagepub.com/doi/10.1177/1357034X11432562	Rotoscopic tracing and repetition in Fleischer's original apparatus
+oil-on-glass-animation	https://mediaspace.nfb.ca/epk/the-painting/	NFB production documentation of oil painted on glass
+sand-on-glass-animation	https://collection.nfb.ca/film/owl_who_married_goose	Caroline Leaf's source film and direct sand animation
+backlit-silhouette-puppetry	https://www.bfi.org.uk/inside-the-archive/features/object-week-lotte-reiniger-cut-out-figures-backgrounds-cinderella	BFI's preserved articulated cutout figures and filming notes
+wire-armature-stop-motion	https://research-repository.griffith.edu.au/bitstreams/237f4d99-ddc6-4a49-ad57-5a5e3762ade2/download#page=24	Research on materials used in stop-motion models and their visual behavior
+needle-felt-stop-motion	https://research-repository.griffith.edu.au/bitstreams/237f4d99-ddc6-4a49-ad57-5a5e3762ade2/download#page=24	Research on materials used in stop-motion models and their visual behavior
+replacement-face-stop-motion	https://research-repository.griffith.edu.au/bitstreams/237f4d99-ddc6-4a49-ad57-5a5e3762ade2/download#page=24	Research on materials used in stop-motion models and their visual behavior
+replacement-face-stop-motion	https://www.autodesk.com/customer-stories/laika-blends-digital-and-physical	LAIKA's practical replacement faces and fabrication workflow
+pixilation-stop-motion	https://www.nfb.ca/film/neighbours_voisins/	NFB's original McLaren pixilation film
+photographic-cutout-animation	https://www.bfi.org.uk/inside-the-archive/features/object-week-lotte-reiniger-cut-out-figures-backgrounds-cinderella	BFI's preserved articulated cutout figures and filming notes
+scratched-film-animation	https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=77	McLaren's original technical record of drawn-on and scratched film
+direct-on-film-dye-animation	https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=77	McLaren's original technical record of drawn-on and scratched film
+clay-relief-animation	https://research-repository.griffith.edu.au/bitstreams/237f4d99-ddc6-4a49-ad57-5a5e3762ade2/download#page=24	Research on materials used in stop-motion models and their visual behavior
+ferrofluid-macro-animation	https://mussl.mie.utoronto.ca/research/ferrofluids/	University of Toronto laboratory explaining magnetic fluid visual behavior
+ink-tank-particle-animation	https://www.sidefx.com/tutorials/ink-in-water-effect-with-houdini/	SideFX examples of modeled ink dispersion
+dry-brush-cel-effects	https://www.cartoonart.org/a-treasury-of-animation-2025	Archive of drafts and finished animation materials across visual periods
+dry-brush-cel-effects	https://www.disneyanimation.com/process/hand-drawn-animation/	Disney production reference for character motion and traditional effects
+line-boil-pencil-animation	https://www.cartoonart.org/a-treasury-of-animation-2025	Archive of drafts and finished animation materials across visual periods
+line-boil-pencil-animation	https://www.disneyanimation.com/process/hand-drawn-animation/	Disney production reference for character motion and traditional effects
+drawn-smear-frame	https://www.cartoonart.org/a-treasury-of-animation-2025	Archive of drafts and finished animation materials across visual periods
+drawn-smear-frame	https://www.disneyanimation.com/process/hand-drawn-animation/	Disney production reference for character motion and traditional effects
+animation-layout-blue-pencil	https://www.disneyanimation.com/process/layout/	Disney's layout, perspective and camera planning
+grayscale-animatic-boards	https://www.disneyanimation.com/process/layout/	Disney's layout, perspective and camera planning
+grayscale-animatic-boards	https://www.disneyanimation.com/process/story/	Studio examples of story sketches and visual beats
+rotoscope-luminous-monoline	https://journals.sagepub.com/doi/10.1177/1357034X11432562	Rotoscopic tracing and repetition in Fleischer's original apparatus
+ray-traced-refractive-caustics	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+ray-traced-refractive-caustics	https://docs.blender.org/manual/en/4.4/render/cycles/render_settings/light_paths.html	Cycles light, transmission and volume path concepts
+ambient-occlusion-clay-render	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+pbr-material-turntable	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+subsurface-scattering-render	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+path-traced-color-bleed	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+path-traced-color-bleed	https://docs.blender.org/manual/en/4.4/render/cycles/render_settings/light_paths.html	Cycles light, transmission and volume path concepts
+gaussian-splat-point-cloud	https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/	Original INRIA Gaussian Splatting research and rendering examples
+signed-distance-field-rendering	https://iquilezles.org/articles/distfunctions/	Inigo Quilez's documented distance field geometry
+raymarched-voxel-volume	https://docs.blender.org/manual/en/4.4/render/cycles/render_settings/light_paths.html	Cycles light, transmission and volume path concepts
+delaunay-wire-mesh	https://doc.cgal.org/latest/Triangulation_2/index.html	CGAL documentation on Delaunay connections and Voronoi duals
+fractured-voronoi-render	https://doc.cgal.org/latest/Triangulation_2/index.html	CGAL documentation on Delaunay connections and Voronoi duals
+photogrammetry-workprint	https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/features-and-workflows/3d-capture	Adobe definition of reconstructed meshes and photographic texture
+radiance-field-view-synthesis	https://arxiv.org/abs/2003.08934	Original NeRF paper on view-dependent learned radiance
+uv-checker-preview-render	https://docs.blender.org/manual/en/latest/editors/image/image_settings.html	Blender generated grid settings for UV inspection
+tangent-space-normal-visualization	https://docs.blender.org/manual/en/5.2/render/shader_nodes/displacement/normal_map.html	Blender manual on tangent-space normals
+depth-map-false-color	https://docs.blender.org/manual/en/3.0/render/layers/passes.html	Blender raw Z pass rasterizes distance, used as a false-color mapping
+procedural-flow-marble-shader	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+crosshatch-toon-shader	https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/toon.html	Blender documentation on shade band definitions; hatch overlay based on comics ink traditions
+thin-film-iridescence-render	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+anisotropic-brushed-metal-render	https://rmanwiki-26.pixar.com/space/REN26/19661415	Pixar surface shading model, anisotropy, scattering and layered materials
+phosphor-crt-raster	https://archive.computerhistory.org/resources/access/text/2024/06/102739349-05-0002-acc.pdf#page=19	Computer History Museum's raster, vector and display hardware reference
+vector-phosphor-display	https://archive.computerhistory.org/resources/access/text/2024/06/102739349-05-0002-acc.pdf#page=19	Computer History Museum's raster, vector and display hardware reference
+motion-vector-datamosh	https://www.adobe.com/uk/express/learn/blog/what-is-datamosh	Adobe’s reference for motion-vector and frame-removal glitch effects
+bayer-matrix-monochrome-dither	https://archive.computerhistory.org/resources/access/text/2024/06/102739349-05-0002-acc.pdf#page=19	Computer History Museum's raster, vector and display hardware reference
+bayer-matrix-monochrome-dither	https://helpx.adobe.com/in_hi/photoshop/desktop/adjust-color/color-modes/convert-an-image-to-bitmap-mode.html	Adobe pattern dithering and monochrome bitmap examples
+ansi-terminal-block-art	https://archive.computerhistory.org/resources/access/text/2024/06/102739349-05-0002-acc.pdf#page=19	Computer History Museum's raster, vector and display hardware reference
+ansi-terminal-block-art	https://www.asciiart.eu/history-of-ascii-art	ASCII Art Archive on type-based output and ANSI descendants
+dot-matrix-glyph-shading	https://www.asciiart.eu/history-of-ascii-art	ASCII Art Archive on type-based output and ANSI descendants
+international-style-grid-poster	https://www.nb.admin.ch/en/the-international-style-1950-1970	Swiss International Typographic Style
+international-style-grid-poster	https://www.designatlas.org/en/foundations/design-history-and-criticism/international-typographic-style/	Swiss International Typographic Style
+basel-new-wave-typographic-poster	https://collections.lacma.org/object/207626	Basel New Wave typography
+basel-new-wave-typographic-poster	https://collections.lacma.org/object/207624	Basel New Wave typography
+de-stijl-plane-grid	https://www.moma.org/collection/terms/de-stijl	De Stijl geometry
+de-stijl-plane-grid	https://mediation.centrepompidou.fr/education/ressources/ENS-mondrian/ENS-mondrian-en.html	De Stijl geometry
+polish-theatre-poster-ink-symbolism	https://www.moma.org/calendar/exhibitions/955	Polish theatre poster
+polish-theatre-poster-ink-symbolism	https://ionloft.com/design-principles-illustrated/styles/polish-poster-school/	Polish theatre poster
+czech-surreal-cinema-poster	https://eyeondesign.aiga.org/czech-surrealist-eva-svankmajerovas-film-posters-and-hand-lettering-evoke-the-sense-of-touch/	Czech surreal film poster
+czech-surreal-cinema-poster	https://www.nfa.cz/en/collection/collection-contents/posters-photographs-and-others	Czech surreal film poster
+japanese-cultural-expo-foil-poster	https://collections.si.edu/search/detail/edanmdm%3Achndm_2009-20-44	Modern Japanese exposition graphics
+japanese-cultural-expo-foil-poster	https://www.museum.kit.ac.jp/img/nenpo12.pdf#page=27	Modern Japanese exposition graphics
+duotone-museum-exhibition-poster	https://www.cooperhewitt.org/exhibitions/how-posters-work/	Exhibition poster and duotone
+duotone-museum-exhibition-poster	https://artprint.umbc.edu/wp-content/uploads/sites/513/2019/04/Duotone.pdf#page=1	Exhibition poster and duotone
+xerox-punk-flyer	https://exhibits-prod.library.cornell.edu/punkfest/feature/pre-1976-punk-s-visual-antecedents	Photocopied punk ephemera
+xerox-punk-flyer	https://digital.library.cornell.edu/collections/punkflyers	Photocopied punk ephemera
+dada-photocollage-page	https://www.moma.org/collection/terms/dada	Dada photomontage
+dada-photocollage-page	https://www.moma.org/magazine/articles/1430	Dada photomontage
+memphis-pattern-graphics	https://designmuseum.org/memphis	Memphis design
+cranbrook-deconstructed-editorial	https://eyeondesign.aiga.org/how-cranbrooks-design-program-redefined-how-we-make-and-talk-about-graphic-design/	Cranbrook editorial typography
+cranbrook-deconstructed-editorial	https://assets.peoplesgdarchive.org/item/18041/cranbrook-design-and-type-treatment	Cranbrook editorial typography
+datamoshed-bitmap-letterforms	https://old.rhizome.org/editorial/2009/feb/25/pixel-bleed/	Raster compression and datamoshing
+datamoshed-bitmap-letterforms	https://artbase.rhizome.org/wiki/Q2838	Raster compression and datamoshing
+reverse-type-counterforms	https://openlab.citytech.cuny.edu/falk-comd2300-fa21/files/2020/09/4-LEC4-Anatomy_v2.pdf#page=39	Typography anatomy
+modular-stencil-glyph-poster	https://typography.network/wp-content/uploads/2022/12/Kindel_TypPp_5_Recollecting-stencil-letters.pdf#page=29	Stencil typography
+seven-segment-lcd-abstraction	https://www.nxp.jp/docs/en/engineering-bulletin/EB762.pdf#page=1	Segmented electronic displays
+amber-dot-matrix-display-layout	https://www.kingbrightusa.com/images/catalog/SPEC/TA20-11SURKWA.pdf#page=1	Dot-matrix electronic displays
+amber-dot-matrix-display-layout	https://www.ti.com/lit/an/slvafm7/slvafm7.pdf#page=10	Dot-matrix electronic displays
+overscale-didone-type-specimen	https://openlab.citytech.cuny.edu/comd1127-type-media-ol39-f20/files/2020/08/Classification-of-Type.pdf#page=5	Didone type anatomy
+overscale-didone-type-specimen	https://www.ntf.uni-lj.si/igt/wp-content/uploads/sites/8/2015/09/Bodoni_Didot_06.pdf#page=7	Didone type anatomy
+geometric-monoline-glyph-relief	https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf#page=62	Geometric letterforms
+geometric-monoline-glyph-relief	https://www.adobe.com/creativecloud/design/discover/typography.html	Geometric letterforms
+defaced-editorial-overprint	https://www.cjr.org/special_report/adbusters-occupy-great-magazines.php	Editorial intervention
+defaced-editorial-overprint	https://exhibits-prod.library.cornell.edu/punkfest/feature/pre-1976-punk-s-visual-antecedents	Editorial intervention
+red-black-pocket-digest	https://modjourn.org/wp-content/uploads/1956/01/magazines-twentieth-century.pdf#page=327	Pocket-digest format
+red-black-pocket-digest	https://csts.ua.edu/files/2022/09/readers-digest.pdf#page=1	Pocket-digest format
+y2k-airbrush-event-flyer	https://vocab.design/chrome-aesthetic	Turn-of-the-millennium graphic treatment
+y2k-airbrush-event-flyer	https://design-repository-production.up.railway.app/styles/y2k/	Turn-of-the-millennium graphic treatment
+acid-graphics-club-flyer	https://assets.peoplesgdarchive.org/item/2506/rave-art	Acid-house club graphics
+acid-graphics-club-flyer	https://forgettherules.co.uk/from-acid-house-to-today-how-rave-graphics-changed/	Acid-house club graphics
+vienna-secession-ornamental-grid	https://onlinecollection.leopoldmuseum.org/en/object/1891-poster-design-for-ver-sacrum-first-major-art-exhibition-of-the-secession/	Vienna Secession graphics
+vienna-secession-ornamental-grid	https://onlinecollection.leopoldmuseum.org/en/object/34739-poster-for-the-5th-exhibition-of-the-vienna-secession/	Vienna Secession graphics
+streamline-moderne-maritime-poster	https://www.moma.org/collection/works/6091/	Streamline maritime poster
+streamline-moderne-maritime-poster	https://www.moma.org/calendar/exhibitions/3564/installation_images/6397	Streamline maritime poster
+deco-syncopated-jazz-poster	https://library.si.edu/finding-aid/art-deco-graphic-design-resources-cooper-hewitt-smithsonian-design-library	Art Deco graphic design
+deco-syncopated-jazz-poster	https://www.si.edu/object/jazz-age-american-style-1920s-sarah-d-coffin-and-stephen-harrison-contributions-emily-m-orr%3Asiris_sil_1076650	Art Deco graphic design
+hand-brushed-cinema-billboard	https://www.vam.ac.uk/articles/preparing-a-bollywood-poster-for-stretching-asmr	Hand-painted cinema banners
+duotone-modern-jazz-sleeve	https://www.bluenote.com/blue-note-wall-art/	Modern jazz album graphics
+duotone-modern-jazz-sleeve	https://thesis.ncad.ie/T1174_House%20Styles_NC00206008.pdf#page=41	Modern jazz album graphics
+abstract-classical-record-sleeve	https://library.umkc.edu/steinweiss/	Abstract record-sleeve composition
+abstract-classical-record-sleeve	https://www.moma.org/artists/46715-command-records	Abstract record-sleeve composition
+acetate-registration-layout	https://www.egyankosh.ac.in/bitstream/123456789/39356/1/Unit-14.pdf#page=8	Film separation and registration
+acetate-registration-layout	https://lccprintmaking.myblog.arts.ac.uk/files/2020/04/cmyk-prep.pdf#page=1	Film separation and registration
+modular-athletic-pictogram-board	https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=3156694&parentDocumentId=3156692&skipCopyright=true&skipWatermark=true#page=10	Modular athletic pictograms
+court-line-sports-identity	https://www.fiba.basketball/documents/official-basketball-rules/current.pdf#page=6	Painted court geometry
+nordic-modernist-product-catalog	https://www.artek.fi/downloads/Artek-Essentials-Catalogue-2025.pdf#page=80	Nordic product catalog photography
+exploded-parts-catalog-plate	https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Engineering%2BWorking%2BDrawing%2BBasics.pdf#page=20	Exploded technical drawing
+exploded-parts-catalog-plate	https://grail.cs.washington.edu/wp-content/uploads/2015/08/li2008ago.pdf#page=2	Exploded technical drawing
+modular-gauge-interface-graphics	https://hfcc.dot.gov/publications/docs/GeneralGuidance/zz_FAA_GeneralGuidanceDoc_Chapter_03_Section_04.html	Gauge markings and readouts
+schematic-transit-line-map	https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/	Diagrammatic transit maps
+schematic-transit-line-map	https://library.ltmuseum.co.uk/portal/Default/en-GB/RecordView/Index/106	Diagrammatic transit maps
+panoramic-pictorial-walking-map	https://www.loc.gov/collections/panoramic-maps/about-this-collection	Panoramic pictorial maps
+panoramic-pictorial-walking-map	https://guides.loc.gov/maps-illustrated-guide/special-format-maps	Panoramic pictorial maps
+two-color-transit-ticket-print	https://collection.sciencemuseumgroup.org.uk/objects/co9359421/aptis-bus-metrocard	Printed transit ephemera
+two-color-transit-ticket-print	https://tringhistory.tringlocalhistorymuseum.org.uk/Railway/c13_operational.htm	Printed transit ephemera
+intaglio-guilloche-certificate	https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/marking-technologies/guillocherainbow-printing	Guilloché line ornament
+intaglio-guilloche-certificate	https://www.consilium.europa.eu/prado/en/prado-glossary/prado-glossary.pdf#page=47	Guilloché line ornament
+color-field-festival-poster	https://www.moma.org/collection/terms/color-field-painting	Color Field painting
+light-and-space-exhibition-card	https://web.guggenheim.org/exhibitions/turrell/?pp=0	Light and Space
+light-and-space-exhibition-card	https://www-images.lacma.org/s3fs-public/module-uploads/E4EArtandEnvironmentConsolidated.pdf#page=26	Light and Space
+accordion-fold-brochure-layout	https://lib.utah.edu/collections/book-arts/community/Tunnel%20Book%20LP.pdf#page=7	Concertina folding
+archival-editorial-index-grid	https://www.loc.gov/pictures/item/2016718715/	Photographic contact index
+archival-editorial-index-grid	https://www.loc.gov/pictures/item/2005684470/	Photographic contact index
+sports-broadsheet-data-graphics	https://eloncdn.blob.core.windows.net/eu3/sites/153/2018/12/05-Hays.pdf#page=18	Broadsheet and editorial data graphics
+sports-broadsheet-data-graphics	https://www.dailytrustfoundation.org/wp-content/uploads/2019/08/Data-Journalism-Handbook.pdf#page=26	Broadsheet and editorial data graphics
+radial-data-story-poster	https://upcommons.upc.edu/server/api/core/bitstreams/5889b812-7675-4b58-961b-e643ff43f902/content#page=1	Polar-area data graphics
+concrete-poetry-glyph-field	https://journals.uc.edu/index.php/vl/article/view/5120	Concrete visual poetry
+expressive-brush-calligram	https://www.moma.org/explore/inside_out/2014/02/27/apollinaires-visual-poetry/	Calligram composition
+expressive-brush-calligram	https://www.centrepompidou.fr/fr/offre-aux-professionnels/enseignants/dossiers-ressources-sur-lart/de-la-lettre-a-limage/guillaume-apollinaire	Calligram composition
+hand-painted-window-sign	https://heritagecrafts.org.uk/craft/reverse-glass-sign-painting/	Reverse glass sign painting
+hand-painted-window-sign	https://www.nps.gov/orgs/1739/upload/preservation-brief-25-signs.pdf#page=10	Reverse glass sign painting
+fluorescent-market-price-card	https://gupea.ub.gu.se/server/api/core/bitstreams/277aa68f-39db-4718-9908-4dcf4b9e2d0c/content#page=20	Hand-lettered retail signs
+fluorescent-market-price-card	https://projects.sare.org/media/pdf/1/5/2/1523communications-assessment-module.pdf#page=168	Hand-lettered retail signs
+microfiche-editorial-contact-sheet	https://www.loc.gov/marc/bibliographic/bd007h.html	Microfiche format
+microfiche-editorial-contact-sheet	https://www.archives.gov/research/catalog/lcdrg/authority-lists/specific-media-type	Microfiche format
+eighties-geometric-packaging-print	https://peoplesgdarchive.org/item/8148/dinky-donuts-1982-cereal-box	1980s commercial packaging
+eighties-geometric-packaging-print	https://designmuseum.org/memphis	1980s commercial packaging
+sequential-instruction-pictograms	https://ikeamuseum.com/wp-content/uploads/2021/04/ikea-museum-flatpack-exhibition-200124.pdf#page=18	Sequential assembly instructions
+sequential-instruction-pictograms	https://proceedings.nips.cc/paper_files/paper/2022/file/b645d1a085bcb39bece5c03703b62464-Paper-Datasets_and_Benchmarks.pdf#page=2	Sequential assembly instructions
+miniature-engraved-postage-graphic	https://postalmuseum.si.edu/exhibition/stamps-take-flight-creating-america%E2%80%99s-stamps/classic-engraving	Postal stamp line engraving
+miniature-engraved-postage-graphic	https://postalmuseum.si.edu/exhibition/about-philately/printing-and-production-equipment	Postal stamp line engraving
+prismatic-security-label-graphic	https://euipo.europa.eu/anti-counterfeiting-and-anti-piracy-technology-guide/print/pdf/node/20/download#page=1	Diffractive foil graphics
+near-infrared-false-color	https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/	Near-infrared color represents reflected radiation and band assignments
+anisotropic-brushed-metal-render	https://help.autodesk.com/cloudhelp/2016/ENU/mental-ray-docs/mr_docs/tutorials/architectural-library.pdf#page=65	Directional highlight stretch and physical brushing
+pixilation-stop-motion	https://www3.nfb.ca/archives_mclaren/notech/NT_EN.pdf#page=82	Historic pixilation technique using real performers animated frame by frame
+slit-scan-time-photography	https://www.davidhazy.org/andpph/text-art+math/index.html	Temporal sampling and repeated fixed information through the slit
+sailor-moon-style	https://www.toei-animation.com/catalog/sailor-moon/	Television anime model sheets and cel appearance
+tangent-space-normal-visualization	https://experienceleague.adobe.com/en/docs/substance-3d-designer/using/learning-tutorials/essentials/glossary	Normal-map vectors represented directly by RGB channels
+kintsugi-inspired-digital-art	https://asia.si.edu/accessibility/japanese-art-from-the-collection-accessible-label-text/	Japanese lacquer and powdered-gold ceramic repair
+bauhaus	https://www.moma.org/collection/works/5101	Herbert Bayer graphic design and geometric typographic structure

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MiniMax H3 Style Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <header class="top">
+        <div class="bar">
+            <h1>MiniMax H3 Style Gallery</h1>
+            <input id="search" type="search" aria-label="Search style names and prompts" placeholder="Search styles and prompts" autocomplete="off">
+            <select id="sort" aria-label="Sort styles">
+                <option value="original">Original order</option>
+                <option value="az">Name A–Z</option>
+                <option value="za">Name Z–A</option>
+            </select>
+            <button id="favorites" type="button" aria-pressed="false">Favorites</button>
+            <button id="random" type="button">Random style</button>
+            <span id="stats" role="status"></span>
+        </div>
+    </header>
+    <main>
+        <p id="status" role="status">Loading MiniMax H3 styles…</p>
+        <div id="grid" class="grid"></div>
+        <button id="more" type="button" hidden>Load more</button>
+    </main>
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-name">
+        <button id="close" class="close" type="button">Close preview</button>
+        <button id="previous" class="nav prev" type="button" aria-label="Previous style">‹</button>
+        <div class="dialog">
+            <div class="large-preview">
+                <span class="preview-unavailable">Preview unavailable</span>
+                <img id="large-image" alt="">
+            </div>
+            <div class="details">
+                <h2 id="lightbox-name"></h2>
+                <span id="counter"></span>
+                <p id="lightbox-prompt"></p>
+                <div class="detail-actions">
+                    <button id="select-style" class="primary" type="button">Select style</button>
+                    <button id="copy-prompt" type="button">Copy style prompt</button>
+                    <button id="copy-name" type="button">Copy style name</button>
+                    <button id="favorite-style" type="button">Add favorite</button>
+                </div>
+            </div>
+        </div>
+        <button id="next" class="nav next" type="button" aria-label="Next style">›</button>
+    </div>
+    <script type="module" src="gallery-page.mjs"></script>
+</body>
+</html>

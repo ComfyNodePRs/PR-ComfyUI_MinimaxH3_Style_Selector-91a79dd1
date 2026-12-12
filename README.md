@@ -4,6 +4,9 @@
 
 A visual style prompt selector for MiniMax H3 Image. The catalog includes 600 styles, preserving all 397 names and IDs from Krea2 Style Selector and adding 203 presets covering photography, animation, traditional arts, and graphic design.
 
+<img width="1230" height="951" alt="image" src="https://github.com/user-attachments/assets/46acf814-660a-49aa-b969-bc08652db594" />
+
+
 ## Usage
 
 1. Place this folder in `ComfyUI/custom_nodes` and restart ComfyUI.

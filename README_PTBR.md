@@ -3,6 +3,7 @@
 [English](README.md)
 
 Seletor visual de prompts de estilo para o MiniMax H3 Image. O catálogo reúne 600 estilos, com os 397 nomes e IDs do Krea2 Style Selector e 203 presets adicionais de fotografia, animação, artes tradicionais e design gráfico.
+<img width="1230" height="951" alt="image" src="https://github.com/user-attachments/assets/2ca55219-4770-4f3e-a25f-bdc2b7d26fa4" />
 
 ## Como usar
 

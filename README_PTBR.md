@@ -9,7 +9,9 @@ Seletor visual de prompts de estilo para o MiniMax H3 Image. O catálogo reúne 
 1. Coloque esta pasta em `ComfyUI/custom_nodes` e reinicie o ComfyUI.
 2. Adicione **ComfyUI_MinimaxH3_Style_Selector** em **MiniMax → Style**.
 3. Use o menu de estilos, os botões de navegação ou a galeria. Na galeria, você pode pesquisar, ordenar, marcar favoritos e copiar o prompt.
-4. Concatene a descrição do assunto com a saída `style_prompt` e conecte o resultado à entrada `prompt` do **MiniMax H3 Image Conditioning**. A saída `style_name` fornece o nome do preset.
+4. No **Concatenate Text**, coloque a descrição da cena em `string_a` e conecte `style_prompt` a `string_b`. Termine a cena com um ponto e use um único espaço como delimitador. Conecte o resultado à entrada `prompt` do **MiniMax H3 Image Conditioning**. A saída `style_name` fornece o nome do preset.
+
+Depois de atualizar o catálogo, reinicie o ComfyUI e recarregue a aba do navegador. Para comparar estilos, mantenha a cena e a seed fixas e deixe as indicações de estilo fora da descrição da cena. Cada preset já descreve a técnica, a referência e as características visuais.
 
 Os prompts são escritos em inglês e descrevem o estilo. Para comparar as prévias, todas usam a mesma descrição de uma jovem adulta em seu quarto. As imagens da galeria são geradas com o ImageGen e armazenadas localmente em WebP com 1254 × 1254 pixels. Nos casos em que o gerador recusou uma referência direta, a prévia demonstra as técnicas visuais do estilo em uma imagem original.
 
